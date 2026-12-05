@@ -1,4 +1,4 @@
-# Lead Syncing Schema - LinkedIn | Microsoft Learn
+# Lead Syncing Schema - LinkedIn
 
 Lead Forms are used to request data from members responding to the Lead Form. Lead Forms can include multiple questions, hidden fields, and custom consent checkboxes. Many of these components are structured as sub-objects of the Lead Form.
 

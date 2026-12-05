@@ -1,4 +1,4 @@
-# LinkedIn Marketing API URN Resolution - LinkedIn | Microsoft Learn
+# LinkedIn Marketing API URN Resolution - LinkedIn
 
 Warning
 

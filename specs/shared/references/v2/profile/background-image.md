@@ -1,4 +1,4 @@
-# Background Image Fields - LinkedIn | Microsoft Learn
+# Background Image Fields - LinkedIn
 
 This field wae deprecated on December 1, 2018. Please refer to [Background Picture fields](background-picture) and [Media Migration Guide](../../migrations/media-migration) for more information.
 

@@ -1,4 +1,4 @@
-# Boost analytics - LinkedIn | Microsoft Learn
+# Boost analytics - LinkedIn
 
 Warning
 

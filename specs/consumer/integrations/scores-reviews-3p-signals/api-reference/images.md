@@ -1,4 +1,4 @@
-# Images API (/profileImages) - LinkedIn | Microsoft Learn
+# Images API (/profileImages) - LinkedIn
 
 The Images API enables authenticated partner applications to upload and fetch image assets that can be attached to [Profile Components API](profile-components?context=linkedin/consumer/context) deliverables (for example, project media).
 

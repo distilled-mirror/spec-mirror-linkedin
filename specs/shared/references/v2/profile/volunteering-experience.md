@@ -1,4 +1,4 @@
-# Volunteering Experience Fields - LinkedIn | Microsoft Learn
+# Volunteering Experience Fields - LinkedIn
 
 | Field Name | Required | Description |
 | --- | --- | --- |

@@ -1,4 +1,4 @@
-# Documents API (/profileDocuments) - LinkedIn | Microsoft Learn
+# Documents API (/profileDocuments) - LinkedIn
 
 The Documents API enables authenticated partner applications to upload document assets that can be attached to a [Profile Components API](profile-components?context=linkedin/consumer/context) deliverable (for example, project media).
 

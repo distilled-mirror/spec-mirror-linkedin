@@ -1,4 +1,4 @@
-# UGC Bing Geo Migration Guide - LinkedIn | Microsoft Learn
+# UGC Bing Geo Migration Guide - LinkedIn
 
 Warning
 

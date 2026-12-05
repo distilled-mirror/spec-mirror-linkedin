@@ -1,4 +1,4 @@
-# Course Fields - LinkedIn | Microsoft Learn
+# Course Fields - LinkedIn
 
 | Field Name | Required | Description |
 | --- | --- | --- |

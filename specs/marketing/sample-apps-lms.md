@@ -1,4 +1,4 @@
-# Marketing Sample Application - LinkedIn | Microsoft Learn
+# Marketing Sample Application - LinkedIn
 
 Warning
 

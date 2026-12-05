@@ -1,4 +1,4 @@
-# Website Visitors Retargeting - LinkedIn | Microsoft Learn
+# Website Visitors Retargeting - LinkedIn
 
 Warning
 

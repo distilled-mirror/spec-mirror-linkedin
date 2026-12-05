@@ -1,4 +1,4 @@
-# Volunteering Interest Fields - LinkedIn | Microsoft Learn
+# Volunteering Interest Fields - LinkedIn
 
 | Field Name | Sub-Field Name | Required | Description |
 | --- | --- | --- | --- |

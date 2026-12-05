@@ -1,4 +1,4 @@
-# Profile Education Reference Schema - LinkedIn | Microsoft Learn
+# Profile Education Reference Schema - LinkedIn
 
 | Field Name | Sub-Field Name | Required | Description |
 | --- | --- | --- | --- |

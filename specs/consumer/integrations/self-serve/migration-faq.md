@@ -1,4 +1,4 @@
-# Self-Serve Migration FAQ - LinkedIn | Microsoft Learn
+# Self-Serve Migration FAQ - LinkedIn
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# LinkedIn API URNs and IDs - LinkedIn | Microsoft Learn
+# LinkedIn API URNs and IDs - LinkedIn
 
 ## URNs
 

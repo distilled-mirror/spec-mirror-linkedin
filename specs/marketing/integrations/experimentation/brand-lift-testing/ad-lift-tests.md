@@ -1,4 +1,4 @@
-# LinkedIn Brand Lift Testing Management API - LinkedIn | Microsoft Learn
+# LinkedIn Brand Lift Testing Management API - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# LinkedIn Brand Lift Testing Data Formats And Translations - LinkedIn | Microsoft Learn
+# LinkedIn Brand Lift Testing Data Formats And Translations - LinkedIn
 
 Warning
 

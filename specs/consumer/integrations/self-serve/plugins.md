@@ -1,4 +1,4 @@
-# Plugins - LinkedIn | Microsoft Learn
+# Plugins - LinkedIn
 
 Plugins are a quick and easy way to drop LinkedIn functionality into your website. Use the tools below to automatically generate JavaScript snippets to copy and paste directly to your sites.
 

@@ -1,4 +1,4 @@
-# LinkedIn 2-Legged OAuth Flow - LinkedIn | Microsoft Learn
+# LinkedIn 2-Legged OAuth Flow - LinkedIn
 
 If your application needs to access APIs that are not member specific, use the Client Credential Flow. Your application **cannot** access these APIs by default.
 

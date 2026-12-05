@@ -1,4 +1,4 @@
-# Member post boost - LinkedIn | Microsoft Learn
+# Member post boost - LinkedIn
 
 Warning
 

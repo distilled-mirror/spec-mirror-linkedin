@@ -1,4 +1,4 @@
-# Manage Media Plans - LinkedIn | Microsoft Learn
+# Manage Media Plans - LinkedIn
 
 Warning
 

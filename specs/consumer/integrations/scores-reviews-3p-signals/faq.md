@@ -1,4 +1,4 @@
-# Scores, Reviews and 3P Signals – FAQ - LinkedIn | Microsoft Learn
+# Scores, Reviews and 3P Signals – FAQ - LinkedIn
 
 This FAQ covers common questions about integrating the Credibility Signal V2 API, including access, authentication, data handling, and rate limits.
 

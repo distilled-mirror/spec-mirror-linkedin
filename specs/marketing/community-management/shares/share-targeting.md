@@ -1,4 +1,4 @@
-# Share Targeting - LinkedIn | Microsoft Learn
+# Share Targeting - LinkedIn
 
 Warning
 

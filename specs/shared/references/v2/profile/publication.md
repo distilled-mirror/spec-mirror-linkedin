@@ -1,4 +1,4 @@
-# Publication Fields - LinkedIn | Microsoft Learn
+# Publication Fields - LinkedIn
 
 | Field Name | Sub-Field Name | Required | Description |
 | --- | --- | --- | --- |

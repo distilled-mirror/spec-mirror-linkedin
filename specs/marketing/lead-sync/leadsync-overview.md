@@ -1,4 +1,4 @@
-# Lead Sync - Overview - LinkedIn | Microsoft Learn
+# Lead Sync - Overview - LinkedIn
 
 Warning
 

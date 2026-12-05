@@ -1,4 +1,4 @@
-# Using the Conversions API Payload Builder - LinkedIn | Microsoft Learn
+# Using the Conversions API Payload Builder - LinkedIn
 
 Warning
 

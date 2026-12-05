@@ -1,4 +1,4 @@
-# Integration Requirements for Event Management - LinkedIn | Microsoft Learn
+# Integration Requirements for Event Management - LinkedIn
 
 Warning
 

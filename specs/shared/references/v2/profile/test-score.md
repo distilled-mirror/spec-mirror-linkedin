@@ -1,4 +1,4 @@
-# Test Score Fields - LinkedIn | Microsoft Learn
+# Test Score Fields - LinkedIn
 
 | Field Name | Required | Description |
 | --- | --- | --- |

@@ -1,4 +1,4 @@
-# Basic Profile Fields - LinkedIn | Microsoft Learn
+# Basic Profile Fields - LinkedIn
 
 | Field Name | Description |
 | --- | --- |

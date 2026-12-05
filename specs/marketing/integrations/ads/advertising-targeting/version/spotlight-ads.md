@@ -1,4 +1,4 @@
-# Spotlight Ads API - LinkedIn | Microsoft Learn
+# Spotlight Ads API - LinkedIn
 
 Warning
 

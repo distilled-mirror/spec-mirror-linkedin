@@ -1,4 +1,4 @@
-# LinkedIn API Pagination - LinkedIn | Microsoft Learn
+# LinkedIn API Pagination - LinkedIn
 
 API calls that return a large number of entities are broken up into multiple pages of results. You might need to make multiple API calls with slightly varied paging parameters to iteratively collect all the data you are trying to gather.
 

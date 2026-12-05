@@ -1,4 +1,4 @@
-# Tips to Get Started - LinkedIn | Microsoft Learn
+# Tips to Get Started - LinkedIn
 
 Warning
 

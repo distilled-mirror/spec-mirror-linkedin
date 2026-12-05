@@ -1,4 +1,4 @@
-# Third-Party Tracking - LinkedIn | Microsoft Learn
+# Third-Party Tracking - LinkedIn
 
 Warning
 

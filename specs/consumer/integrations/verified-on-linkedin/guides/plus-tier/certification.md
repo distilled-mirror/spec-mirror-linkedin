@@ -1,4 +1,4 @@
-# Verified on LinkedIn Plus – Partner Certification - LinkedIn | Microsoft Learn
+# Verified on LinkedIn Plus – Partner Certification - LinkedIn
 
 All Verified Plus partners must complete this certification process to be approved for production access. The checklist covers OAuth integration, verification workflows, error handling, and LinkedIn policy compliance.
 

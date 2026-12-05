@@ -1,4 +1,4 @@
-# VAST Tag Video Ads API - LinkedIn | Microsoft Learn
+# VAST Tag Video Ads API - LinkedIn
 
 Warning
 

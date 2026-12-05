@@ -1,4 +1,4 @@
-# Integration Requirements for Media Planning - LinkedIn | Microsoft Learn
+# Integration Requirements for Media Planning - LinkedIn
 
 Warning
 

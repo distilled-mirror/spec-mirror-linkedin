@@ -1,4 +1,4 @@
-# Organization post boost - LinkedIn | Microsoft Learn
+# Organization post boost - LinkedIn
 
 Warning
 

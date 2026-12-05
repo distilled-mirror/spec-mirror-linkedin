@@ -1,4 +1,4 @@
-# Integration Requirements for Audience Insights - LinkedIn | Microsoft Learn
+# Integration Requirements for Audience Insights - LinkedIn
 
 Warning
 

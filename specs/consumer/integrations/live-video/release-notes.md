@@ -1,4 +1,4 @@
-# Live Events Announcements & Release Notes - LinkedIn | Microsoft Learn
+# Live Events Announcements & Release Notes - LinkedIn
 
 Bookmark this page to get the latest Live Events API announcements and release notes.
 

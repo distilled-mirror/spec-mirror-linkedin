@@ -1,4 +1,4 @@
-# Jobs Ads API - LinkedIn | Microsoft Learn
+# Jobs Ads API - LinkedIn
 
 Warning
 

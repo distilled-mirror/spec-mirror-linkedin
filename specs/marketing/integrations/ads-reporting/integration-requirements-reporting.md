@@ -1,4 +1,4 @@
-# Integration Requirements for Reporting - LinkedIn | Microsoft Learn
+# Integration Requirements for Reporting - LinkedIn
 
 Warning
 

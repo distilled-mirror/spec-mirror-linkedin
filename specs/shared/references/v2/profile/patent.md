@@ -1,4 +1,4 @@
-# Patent Fields - LinkedIn | Microsoft Learn
+# Patent Fields - LinkedIn
 
 | Field Name | Sub-Field Name | Required | Description |
 | --- | --- | --- | --- |

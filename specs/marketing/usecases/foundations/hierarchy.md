@@ -1,4 +1,4 @@
-# Account Structure and Hierarchy - LinkedIn | Microsoft Learn
+# Account Structure and Hierarchy - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Language Fields - LinkedIn | Microsoft Learn
+# Language Fields - LinkedIn
 
 | Field Name | Required | Description |
 | --- | --- | --- |

@@ -1,4 +1,4 @@
-# Company Intelligence - Overview - LinkedIn | Microsoft Learn
+# Company Intelligence - Overview - LinkedIn
 
 Warning
 

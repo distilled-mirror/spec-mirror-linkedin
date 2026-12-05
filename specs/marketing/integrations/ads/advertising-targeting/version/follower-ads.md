@@ -1,4 +1,4 @@
-# Follower Ads API - LinkedIn | Microsoft Learn
+# Follower Ads API - LinkedIn
 
 Warning
 

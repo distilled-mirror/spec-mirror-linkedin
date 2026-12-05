@@ -1,4 +1,4 @@
-# Lead Sync Use Cases - LinkedIn | Microsoft Learn
+# Lead Sync Use Cases - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Picture Info Fields - LinkedIn | Microsoft Learn
+# Picture Info Fields - LinkedIn
 
 This field will be deprecated on December 1, 2018. Please refer to [Profile Picture fields](profile-picture) and [Media Migration Guide](../../migrations/media-migration) for more information.
 

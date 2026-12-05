@@ -1,4 +1,4 @@
-# LinkedIn API Request Methods - LinkedIn | Microsoft Learn
+# LinkedIn API Request Methods - LinkedIn
 
 LinkedIn's APIs have an expressive set of methods for interacting.
 

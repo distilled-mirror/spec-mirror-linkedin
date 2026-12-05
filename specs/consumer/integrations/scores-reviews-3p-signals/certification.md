@@ -1,4 +1,4 @@
-# Scores, Reviews and 3P Signals – Partner Certification - LinkedIn | Microsoft Learn
+# Scores, Reviews and 3P Signals – Partner Certification - LinkedIn
 
 All partners must complete this certification process to support GTM launch efforts. API access is provided during the development phase with no restrictions. Each test case must be demonstrated during an end-to-end review with your LinkedIn Business Development and technical contact.
 

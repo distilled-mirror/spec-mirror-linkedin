@@ -1,4 +1,4 @@
-# Member Video Statistics - LinkedIn | Microsoft Learn
+# Member Video Statistics - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Statuses and Propagation - LinkedIn | Microsoft Learn
+# Statuses and Propagation - LinkedIn
 
 Warning
 

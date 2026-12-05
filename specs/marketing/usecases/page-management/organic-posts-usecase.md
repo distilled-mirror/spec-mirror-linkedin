@@ -1,4 +1,4 @@
-# Organic Posts - LinkedIn | Microsoft Learn
+# Organic Posts - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Credibility Signal V2 API (/credibilitySignalV2) - LinkedIn | Microsoft Learn
+# Credibility Signal V2 API (/credibilitySignalV2) - LinkedIn
 
 The Credibility Signal V2 API allows trusted third-party partners to write credibility signals — such as scores, ratings, reviews, and badges — onto LinkedIn member profiles. Signals appear in the **Apps section** of a member's LinkedIn profile and are linked to the partner's LinkedIn Product Page.
 

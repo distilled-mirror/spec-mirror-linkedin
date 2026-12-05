@@ -1,4 +1,4 @@
-# LinkedIn API Protocol Versions - LinkedIn | Microsoft Learn
+# LinkedIn API Protocol Versions - LinkedIn
 
 LinkedIn V2 APIs support two protocol versions: 1.0 and 2.0. See the following syntax differences to help you migrate from 1.0 to 2.0.
 

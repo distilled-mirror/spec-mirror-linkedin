@@ -1,4 +1,4 @@
-# Document Ads API - LinkedIn | Microsoft Learn
+# Document Ads API - LinkedIn
 
 Warning
 

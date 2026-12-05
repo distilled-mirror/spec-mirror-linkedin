@@ -1,4 +1,4 @@
-# Assets API - LinkedIn | Microsoft Learn
+# Assets API - LinkedIn
 
 Warning
 

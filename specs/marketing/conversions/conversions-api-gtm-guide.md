@@ -1,4 +1,4 @@
-# Conversions API - Google Tag Manager (GTM) Server-Side Tagging - Implementation Guide - LinkedIn | Microsoft Learn
+# Conversions API - Google Tag Manager (GTM) Server-Side Tagging - Implementation Guide - LinkedIn
 
 Warning
 

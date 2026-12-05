@@ -1,4 +1,4 @@
-# Lite Profile Fields - LinkedIn | Microsoft Learn
+# Lite Profile Fields - LinkedIn
 
 To access any of the Lite Profile fields listed below, your application must request the `r_liteprofile` member permission scope:
 

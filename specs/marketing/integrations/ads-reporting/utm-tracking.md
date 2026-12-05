@@ -1,4 +1,4 @@
-# Legacy Static UTM Tracking - LinkedIn | Microsoft Learn
+# Legacy Static UTM Tracking - LinkedIn
 
 Warning
 

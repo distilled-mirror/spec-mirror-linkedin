@@ -1,4 +1,4 @@
-# LinkedIn Audience Network - LinkedIn | Microsoft Learn
+# LinkedIn Audience Network - LinkedIn
 
 Warning
 

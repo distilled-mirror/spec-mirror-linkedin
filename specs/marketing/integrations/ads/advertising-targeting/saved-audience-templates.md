@@ -1,4 +1,4 @@
-# Saved Audience Templates - LinkedIn | Microsoft Learn
+# Saved Audience Templates - LinkedIn
 
 Warning
 

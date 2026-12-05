@@ -1,4 +1,4 @@
-# LinkedIn API Data Formats - LinkedIn | Microsoft Learn
+# LinkedIn API Data Formats - LinkedIn
 
 ## Input
 

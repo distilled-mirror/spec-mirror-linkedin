@@ -1,4 +1,4 @@
-# Media Planning API Use Cases - LinkedIn | Microsoft Learn
+# Media Planning API Use Cases - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Text Ads API - LinkedIn | Microsoft Learn
+# Text Ads API - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Audience Insights - LinkedIn | Microsoft Learn
+# Audience Insights - LinkedIn
 
 Warning
 

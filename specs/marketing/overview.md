@@ -1,4 +1,4 @@
-# LinkedIn Marketing API - Overview - LinkedIn | Microsoft Learn
+# LinkedIn Marketing API - Overview - LinkedIn
 
 Warning
 

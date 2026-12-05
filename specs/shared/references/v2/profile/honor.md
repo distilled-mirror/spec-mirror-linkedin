@@ -1,4 +1,4 @@
-# Honor Fields - LinkedIn | Microsoft Learn
+# Honor Fields - LinkedIn
 
 | Field Name | Required | Description |
 | --- | --- | --- |

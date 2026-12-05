@@ -1,4 +1,4 @@
-# LinkedIn API Error Handling - LinkedIn | Microsoft Learn
+# LinkedIn API Error Handling - LinkedIn
 
 HTTP requests can fail for a variety of reasons. LinkedIn provides standard HTTP status codes and clear and concise messages to help you easily understand these errors.
 

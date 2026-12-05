@@ -1,4 +1,4 @@
-# AdLiftTestResults - LinkedIn | Microsoft Learn
+# AdLiftTestResults - LinkedIn
 
 Warning
 

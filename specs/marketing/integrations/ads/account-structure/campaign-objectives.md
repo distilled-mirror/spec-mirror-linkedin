@@ -1,4 +1,4 @@
-# Campaign Objectives - LinkedIn | Microsoft Learn
+# Campaign Objectives - LinkedIn
 
 Warning
 

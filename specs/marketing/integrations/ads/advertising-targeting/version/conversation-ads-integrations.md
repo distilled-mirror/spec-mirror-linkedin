@@ -1,4 +1,4 @@
-# Conversation Ads API - LinkedIn | Microsoft Learn
+# Conversation Ads API - LinkedIn
 
 Warning
 

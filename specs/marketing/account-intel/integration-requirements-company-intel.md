@@ -1,4 +1,4 @@
-# Integration Requirements for Company Intelligence - LinkedIn | Microsoft Learn
+# Integration Requirements for Company Intelligence - LinkedIn
 
 Warning
 

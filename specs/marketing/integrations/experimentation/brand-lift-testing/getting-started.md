@@ -1,4 +1,4 @@
-# Brand Lift Testing Getting Started - LinkedIn | Microsoft Learn
+# Brand Lift Testing Getting Started - LinkedIn
 
 Warning
 

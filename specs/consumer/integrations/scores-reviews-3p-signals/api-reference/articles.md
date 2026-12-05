@@ -1,4 +1,4 @@
-# Off-LinkedIn Deliverables: Articles - LinkedIn | Microsoft Learn
+# Off-LinkedIn Deliverables: Articles - LinkedIn
 
 Important
 

@@ -1,4 +1,4 @@
-# IM Fields - LinkedIn | Microsoft Learn
+# IM Fields - LinkedIn
 
 | Field Name | Required | Description |
 | --- | --- | --- |

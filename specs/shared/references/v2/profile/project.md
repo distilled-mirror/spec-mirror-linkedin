@@ -1,4 +1,4 @@
-# Project Fields - LinkedIn | Microsoft Learn
+# Project Fields - LinkedIn
 
 | Field Name | Sub-Field Name | Required | Description |
 | --- | --- | --- | --- |

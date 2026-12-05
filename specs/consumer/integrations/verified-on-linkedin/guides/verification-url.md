@@ -1,4 +1,4 @@
-# Verification URL - LinkedIn | Microsoft Learn
+# Verification URL - LinkedIn
 
 ## Overview
 

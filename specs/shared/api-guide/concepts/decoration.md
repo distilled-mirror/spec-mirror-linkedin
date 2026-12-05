@@ -1,4 +1,4 @@
-# LinkedIn API Response Decoration - LinkedIn | Microsoft Learn
+# LinkedIn API Response Decoration - LinkedIn
 
 Warning
 

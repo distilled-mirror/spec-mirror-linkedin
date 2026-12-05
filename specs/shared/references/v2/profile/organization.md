@@ -1,4 +1,4 @@
-# Organization Fields - LinkedIn | Microsoft Learn
+# Organization Fields - LinkedIn
 
 | Field Name | Required | Description |
 | --- | --- | --- |

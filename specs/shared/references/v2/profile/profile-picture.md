@@ -1,4 +1,4 @@
-# Profile Picture Fields - LinkedIn | Microsoft Learn
+# Profile Picture Fields - LinkedIn
 
 | Field Name | Description |
 | --- | --- |

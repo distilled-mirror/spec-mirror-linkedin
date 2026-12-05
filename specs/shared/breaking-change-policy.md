@@ -1,4 +1,4 @@
-# LinkedIn API Breaking Change Policy - LinkedIn | Microsoft Learn
+# LinkedIn API Breaking Change Policy - LinkedIn
 
 ## Overview
 

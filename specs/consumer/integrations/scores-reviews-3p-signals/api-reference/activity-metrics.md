@@ -1,4 +1,4 @@
-# Activity Metrics - LinkedIn | Microsoft Learn
+# Activity Metrics - LinkedIn
 
 Activity metrics enable authenticated partner applications to provide recent, partner-validated statistics about a member's use of a connected app or engagement with a Project deliverable.
 

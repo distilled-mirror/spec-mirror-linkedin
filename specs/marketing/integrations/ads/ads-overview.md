@@ -1,4 +1,4 @@
-# Advertising - Overview - LinkedIn | Microsoft Learn
+# Advertising - Overview - LinkedIn
 
 Warning
 

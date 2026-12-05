@@ -1,4 +1,4 @@
-# Integration Requirements for Advertising API - LinkedIn | Microsoft Learn
+# Integration Requirements for Advertising API - LinkedIn
 
 Warning
 

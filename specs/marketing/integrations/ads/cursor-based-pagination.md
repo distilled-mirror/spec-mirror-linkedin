@@ -1,4 +1,4 @@
-# Cursor Based Pagination For Search APIs - LinkedIn | Microsoft Learn
+# Cursor Based Pagination For Search APIs - LinkedIn
 
 Warning
 

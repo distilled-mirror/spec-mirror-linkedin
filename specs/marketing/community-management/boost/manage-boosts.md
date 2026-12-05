@@ -1,4 +1,4 @@
-# Manage boosts - LinkedIn | Microsoft Learn
+# Manage boosts - LinkedIn
 
 Warning
 

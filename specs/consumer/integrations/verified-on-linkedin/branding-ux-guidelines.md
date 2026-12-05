@@ -1,4 +1,4 @@
-# Verified on LinkedIn Branding & UX Guidelines - LinkedIn | Microsoft Learn
+# Verified on LinkedIn Branding & UX Guidelines - LinkedIn
 
 Partners integrating the **Verified on LinkedIn API** must follow these branding and UX guidelines to ensure a consistent and trusted member experience.
 

@@ -1,4 +1,4 @@
-# Boost targeting and saved audiences - LinkedIn | Microsoft Learn
+# Boost targeting and saved audiences - LinkedIn
 
 Warning
 

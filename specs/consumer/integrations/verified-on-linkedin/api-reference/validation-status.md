@@ -1,4 +1,4 @@
-# Validation Status API (/validationStatus) - LinkedIn | Microsoft Learn
+# Validation Status API (/validationStatus) - LinkedIn
 
 The Validation Status API (`/validationStatus`) allows enterprise partners to retrieve the current validation status of LinkedIn members at scale. This API is optimized for bulk or single-member checks and provides validation results across three categories.
 

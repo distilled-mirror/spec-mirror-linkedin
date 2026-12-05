@@ -1,4 +1,4 @@
-# Ad Preview - LinkedIn | Microsoft Learn
+# Ad Preview - LinkedIn
 
 Warning
 

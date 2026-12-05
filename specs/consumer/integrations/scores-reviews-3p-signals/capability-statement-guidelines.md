@@ -1,4 +1,4 @@
-# Scores, Reviews and 3P Signals – Capability Statement Guidelines - LinkedIn | Microsoft Learn
+# Scores, Reviews and 3P Signals – Capability Statement Guidelines - LinkedIn
 
 ## What Is a Capability Statement?
 

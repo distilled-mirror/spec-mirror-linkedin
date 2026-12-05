@@ -1,4 +1,4 @@
-# LinkedIn My Profile MCP Server - LinkedIn | Microsoft Learn
+# LinkedIn My Profile MCP Server - LinkedIn
 
 As a developer, use this guide to connect your AI agent or assistant to the LinkedIn My Profile MCP server, hosted remotely by LinkedIn. The server provides tools to securely read and update supported sections of a LinkedIn member’s own profile after the member grants your integration access.
 

@@ -1,4 +1,4 @@
-# Engagement Retargeting - LinkedIn | Microsoft Learn
+# Engagement Retargeting - LinkedIn
 
 Warning
 

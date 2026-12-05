@@ -1,4 +1,4 @@
-# Object Types - LinkedIn | Microsoft Learn
+# Object Types - LinkedIn
 
 - MultiLocaleString
 - MultiLocaleRichText

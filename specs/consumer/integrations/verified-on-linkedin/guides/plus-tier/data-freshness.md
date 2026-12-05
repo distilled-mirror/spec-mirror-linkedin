@@ -1,4 +1,4 @@
-# Data Freshness - LinkedIn | Microsoft Learn
+# Data Freshness - LinkedIn
 
 Learn how to keep member profile and verification data up-to-date using polling or push notifications.
 

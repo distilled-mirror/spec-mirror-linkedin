@@ -1,4 +1,4 @@
-# Scores, Reviews and 3P Signals – Overview - LinkedIn | Microsoft Learn
+# Scores, Reviews and 3P Signals – Overview - LinkedIn
 
 Important
 

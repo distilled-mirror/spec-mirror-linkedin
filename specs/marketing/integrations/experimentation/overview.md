@@ -1,4 +1,4 @@
-# LinkedIn Marketing Experimentation Integration Overview - LinkedIn | Microsoft Learn
+# LinkedIn Marketing Experimentation Integration Overview - LinkedIn
 
 Warning
 

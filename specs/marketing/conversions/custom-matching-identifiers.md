@@ -1,4 +1,4 @@
-# Custom Matching Identifiers - LinkedIn | Microsoft Learn
+# Custom Matching Identifiers - LinkedIn
 
 Warning
 

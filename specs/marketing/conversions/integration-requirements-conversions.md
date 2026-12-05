@@ -1,4 +1,4 @@
-# Integration Requirements for Conversions API Program - LinkedIn | Microsoft Learn
+# Integration Requirements for Conversions API Program - LinkedIn
 
 Warning
 

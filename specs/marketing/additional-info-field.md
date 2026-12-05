@@ -1,4 +1,4 @@
-# LMS API Additional Info Fields - LinkedIn | Microsoft Learn
+# LMS API Additional Info Fields - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Live Events Target Audiences - LinkedIn | Microsoft Learn
+# Live Events Target Audiences - LinkedIn
 
 With Target Audiences, you can now specify a country, region, or language along with your Organization's Live Events posts. Target Audiences is available for use with Company Pages only. To implement target audiences, there will be a few key changes to your user workflow.
 

@@ -1,4 +1,4 @@
-# LinkedIn API Concepts - LinkedIn | Microsoft Learn
+# LinkedIn API Concepts - LinkedIn
 
 LinkedIn's v2 REST APIs contain a number of concepts that help apply standard RESTful principles at scale, model data consistently, and ultimately provide a well-structured end-to-end developer experience.
 

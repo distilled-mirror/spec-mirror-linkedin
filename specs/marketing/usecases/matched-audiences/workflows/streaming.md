@@ -1,4 +1,4 @@
-# DMP Segment Streaming API Workflow - LinkedIn | Microsoft Learn
+# DMP Segment Streaming API Workflow - LinkedIn
 
 Warning
 
@@ -316,7 +316,31 @@ curl -X POST 'https://api.linkedin.com/v2/adCampaignsV2/{campaign ID}' \
 -H 'Authorization: Bearer {INSERT_TOKEN}' \
 -H 'Content-Type: application/json' \
 -H 'Linkedin-Version: {version number in the format YYYYMM}' \
---data '{"patch":{	"$set":{		"targetingCriteria":{			"include":{				"and":[					{						"or":{							"audienceMatchingSegments":[								"urn:li:adSegment:10001"							]						}					},					{						"or":{							"urn:li:adTargetingFacet:locations":[								"urn:li:geo:103644278"							]						}					}				]			}		}	}}
+--data '{
+	"patch":{
+		"$set":{
+			"targetingCriteria":{
+				"include":{
+					"and":[
+						{
+							"or":{
+								"audienceMatchingSegments":[
+									"urn:li:adSegment:10001"
+								]
+							}
+						},
+						{
+							"or":{
+								"urn:li:adTargetingFacet:locations":[
+									"urn:li:geo:103644278"
+								]
+							}
+						}
+					]
+				}
+			}
+		}
+	}
 }'
 ```
 

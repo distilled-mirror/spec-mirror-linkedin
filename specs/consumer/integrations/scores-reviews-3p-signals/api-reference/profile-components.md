@@ -1,4 +1,4 @@
-# Profile Components API (/profileComponents) - LinkedIn | Microsoft Learn
+# Profile Components API (/profileComponents) - LinkedIn
 
 The Profile Components API enables authenticated partner applications to create and manage deliverables associated with a member's connected apps. A deliverable represents a piece of work or supporting evidence that demonstrates a member's capabilities or activity with a partner's product. Deliverables support app-related projects and, starting in `LinkedIn-Version``202609`, positions (work experience entries).
 

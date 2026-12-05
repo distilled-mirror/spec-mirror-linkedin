@@ -1,4 +1,4 @@
-# Spontaneous Live Events Migration Guide - LinkedIn | Microsoft Learn
+# Spontaneous Live Events Migration Guide - LinkedIn
 
 We are consolidating our Live Events API around a single flow: Scheduled Live Events. Everything, whether the event will go live at a specific time or immediately, will now be created and managed under the scheduled live flow. We are retiring the spontaneous live events flow, moving to a single flow that gives everyone a consistent API surface and allows consolidation of logic around a single integration path.
 

@@ -1,4 +1,4 @@
-# Company Intelligence API - LinkedIn | Microsoft Learn
+# Company Intelligence API - LinkedIn
 
 Warning
 

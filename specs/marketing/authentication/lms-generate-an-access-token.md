@@ -1,4 +1,4 @@
-# Generate an Access Token using Postman - LinkedIn | Microsoft Learn
+# Generate an Access Token using Postman - LinkedIn
 
 Warning
 

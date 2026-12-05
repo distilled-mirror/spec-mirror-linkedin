@@ -1,4 +1,4 @@
-# User Access for Campaign Management - LinkedIn | Microsoft Learn
+# User Access for Campaign Management - LinkedIn
 
 Warning
 

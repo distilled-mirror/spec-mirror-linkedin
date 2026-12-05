@@ -1,4 +1,4 @@
-# Boost overview - LinkedIn | Microsoft Learn
+# Boost overview - LinkedIn
 
 Warning
 

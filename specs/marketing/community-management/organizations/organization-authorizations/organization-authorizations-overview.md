@@ -1,4 +1,4 @@
-# Organization Authorizations Overview - LinkedIn | Microsoft Learn
+# Organization Authorizations Overview - LinkedIn
 
 Warning
 

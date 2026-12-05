@@ -1,4 +1,4 @@
-# Event Management Use Cases - LinkedIn | Microsoft Learn
+# Event Management Use Cases - LinkedIn
 
 With events being a cornerstone of driving brand awareness and pipeline, businesses, and event organizers have recognized the power of reaching a broader audience by having a virtual component (even if they host the event in-person). Virtual and hybrid events provide extended reach, enhanced accessibility, and improved scalability, delivering a high return on investment due to reduced hosting costs.
 

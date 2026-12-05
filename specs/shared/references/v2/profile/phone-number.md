@@ -1,4 +1,4 @@
-# Phone Number Schema - LinkedIn | Microsoft Learn
+# Phone Number Schema - LinkedIn
 
 These phone numbers are listed under the "Contact Info" of the profile section.
 

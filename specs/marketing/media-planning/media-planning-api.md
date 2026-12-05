@@ -1,4 +1,4 @@
-# Media Planning - LinkedIn | Microsoft Learn
+# Media Planning - LinkedIn
 
 Warning
 

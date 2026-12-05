@@ -1,4 +1,4 @@
-# Authentication for Verified on LinkedIn APIs - LinkedIn | Microsoft Learn
+# Authentication for Verified on LinkedIn APIs - LinkedIn
 
 Verified on LinkedIn APIs use OAuth 2.0 for authentication. The authentication method depends on which API you're calling.
 

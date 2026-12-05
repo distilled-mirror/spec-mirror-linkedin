@@ -1,4 +1,4 @@
-# Best Practices for Application Development - LinkedIn | Microsoft Learn
+# Best Practices for Application Development - LinkedIn
 
 LinkedIn members are more comfortable trusting your application when you are transparent about how you will use their data. We recommend following these best practices to help your application deliver the most value.
 

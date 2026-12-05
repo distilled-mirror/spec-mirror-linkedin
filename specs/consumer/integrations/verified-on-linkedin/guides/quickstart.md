@@ -1,4 +1,4 @@
-# Quickstart on Development Tier - LinkedIn | Microsoft Learn
+# Quickstart on Development Tier - LinkedIn
 
 Get started quickly with the **Verified on LinkedIn APIs in 10 minutes** using the Development tier. This tier is designed for rapid prototyping and internal testing using **your own LinkedIn administrator accounts**.
 

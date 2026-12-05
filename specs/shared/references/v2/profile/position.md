@@ -1,4 +1,4 @@
-# Profile Position Reference Schema - LinkedIn | Microsoft Learn
+# Profile Position Reference Schema - LinkedIn
 
 | Field Name | Sub-Field Name | Required | Description |
 | --- | --- | --- | --- |

@@ -1,4 +1,4 @@
-# Best Practices for Secure Applications - LinkedIn | Microsoft Learn
+# Best Practices for Secure Applications - LinkedIn
 
 At LinkedIn, we take the privacy of our members very seriously. When we grant access to APIs, we expect developers to take member privacy just as seriously as we do. The LinkedIn platform uses permissions to protect and prevent abuse of our members' information. By using the [OAuth 2.0](../../authentication/authorization-code-flow) authentication protocol, we allow an application to access LinkedIn data while protecting members' credentials. Because of this protocol, members are ensured that applications on our platform are easy to use *and* protect their privacy and security.
 

@@ -1,4 +1,4 @@
-# DMP Segment Destinations - LinkedIn | Microsoft Learn
+# DMP Segment Destinations - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Matched Audiences Usecases - LinkedIn | Microsoft Learn
+# Matched Audiences Usecases - LinkedIn
 
 ## Overview
 

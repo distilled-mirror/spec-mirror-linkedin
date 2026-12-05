@@ -1,4 +1,4 @@
-# Certification Fields - LinkedIn | Microsoft Learn
+# Certification Fields - LinkedIn
 
 | Field Name | Required | Description |
 | --- | --- | --- |

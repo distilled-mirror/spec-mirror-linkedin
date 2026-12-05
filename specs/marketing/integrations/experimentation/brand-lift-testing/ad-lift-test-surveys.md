@@ -1,4 +1,4 @@
-# LinkedIn Brand Lift Testing Survey API - LinkedIn | Microsoft Learn
+# LinkedIn Brand Lift Testing Survey API - LinkedIn
 
 Warning
 

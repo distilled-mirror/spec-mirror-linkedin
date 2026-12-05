@@ -1,4 +1,4 @@
-# Website Fields - LinkedIn | Microsoft Learn
+# Website Fields - LinkedIn
 
 | Field Name | Sub-Field Name | Required | Description |
 | --- | --- | --- | --- |

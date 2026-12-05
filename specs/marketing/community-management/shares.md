@@ -1,4 +1,4 @@
-# Shares Overview - LinkedIn | Microsoft Learn
+# Shares Overview - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Scores, Reviews and 3P Signals – Getting Started - LinkedIn | Microsoft Learn
+# Scores, Reviews and 3P Signals – Getting Started - LinkedIn
 
 This guide walks through configuring your application, obtaining OAuth credentials, and generating the tokens required to call the Credibility Signal V2 API.
 

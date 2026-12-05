@@ -1,4 +1,4 @@
-# Ad Supply Forecasts - LinkedIn | Microsoft Learn
+# Ad Supply Forecasts - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Use Cases - Audience Insights - LinkedIn | Microsoft Learn
+# Use Cases - Audience Insights - LinkedIn
 
 Warning
 

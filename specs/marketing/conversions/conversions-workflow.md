@@ -1,4 +1,4 @@
-# Conversions API Workflow - LinkedIn | Microsoft Learn
+# Conversions API Workflow - LinkedIn
 
 Warning
 

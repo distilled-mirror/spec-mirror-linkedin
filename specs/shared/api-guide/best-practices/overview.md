@@ -1,4 +1,4 @@
-# Best Practices Overview - LinkedIn | Microsoft Learn
+# Best Practices Overview - LinkedIn
 
 LinkedIn enables application development via a robust collection of APIs. See [Getting Access](../../authentication/getting-access) for details on how to get access.
 

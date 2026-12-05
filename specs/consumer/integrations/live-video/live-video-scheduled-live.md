@@ -1,4 +1,4 @@
-# Scheduled Live Events - LinkedIn | Microsoft Learn
+# Scheduled Live Events - LinkedIn
 
 ## Overall Flow
 

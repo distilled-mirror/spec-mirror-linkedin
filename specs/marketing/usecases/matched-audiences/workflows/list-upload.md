@@ -1,4 +1,4 @@
-# DMP Segment CSV List Upload Workflow - LinkedIn | Microsoft Learn
+# DMP Segment CSV List Upload Workflow - LinkedIn
 
 Warning
 
@@ -209,7 +209,31 @@ curl -X POST 'https://api.linkedin.com/v2/adCampaignsV2/{campaign ID}' \
 -H 'Authorization: Bearer {INSERT_TOKEN}' \
 -H 'Linkedin-Version: {version number in the format YYYYMM}' \
 -H 'Content-Type: application/json' \
---data '{"patch":{	"$set":{		"targetingCriteria":{			"include":{				"and":[					{						"or":{							"audienceMatchingSegments":[								"urn:li:adSegment:10001"							]						}					},					{						"or":{							"urn:li:adTargetingFacet:locations":[								"urn:li:geo:103644278"							]						}					}				]			}		}	}}
+--data '{
+	"patch":{
+		"$set":{
+			"targetingCriteria":{
+				"include":{
+					"and":[
+						{
+							"or":{
+								"audienceMatchingSegments":[
+									"urn:li:adSegment:10001"
+								]
+							}
+						},
+						{
+							"or":{
+								"urn:li:adTargetingFacet:locations":[
+									"urn:li:geo:103644278"
+								]
+							}
+						}
+					]
+				}
+			}
+		}
+	}
 }'
 ```
 

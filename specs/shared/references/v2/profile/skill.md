@@ -1,4 +1,4 @@
-# Skill Fields - LinkedIn | Microsoft Learn
+# Skill Fields - LinkedIn
 
 | Field Name | Required | Description |
 | --- | --- | --- |
