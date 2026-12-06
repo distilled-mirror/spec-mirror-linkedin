@@ -1,4 +1,4 @@
-# Getting Started with Organization Authorizations - LinkedIn
+# Getting Started with Organization Authorizations - LinkedIn | Microsoft Learn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Lead Syncing - LinkedIn | Microsoft Learn
+# Lead Syncing - LinkedIn
 
 Warning
 
@@ -809,7 +809,32 @@ The following example creates an multiple choice question with 2 options.
 #### Sample Request
 
 ```json
-{"question": {	"localized": {		"en_US": "Are you interested"	}},"name": "Custom question 0","questionDetails": {	"multipleChoiceQuestionDetails": {		"options": [{				"text": {					"localized": {						"en_US": "Yes"					}				}			},			{				"text": {					"localized": {						"en_US": "No"					}				}			}		]	}}
+{
+	"question": {
+		"localized": {
+			"en_US": "Are you interested"
+		}
+	},
+	"name": "Custom question 0",
+	"questionDetails": {
+		"multipleChoiceQuestionDetails": {
+			"options": [{
+					"text": {
+						"localized": {
+							"en_US": "Yes"
+						}
+					}
+				},
+				{
+					"text": {
+						"localized": {
+							"en_US": "No"
+						}
+					}
+				}
+			]
+		}
+	}
 }
 ```
 
@@ -1092,7 +1117,73 @@ curl -X GET 'https://api.linkedin.com/rest/leadFormResponses/691c02e7-f7f0-430a-
 #### Sample Response
 
 ```json
-{"owner": {	"sponsoredAccount": "urn:li:sponsoredAccount:522529623"},"submitter": "urn:li:person:MpGcnvaU_p","versionedLeadGenFormUrn": "urn:li:versionedLeadGenForm:(urn:li:leadGenForm:3162,1)","leadMetadata": {	"sponsoredLeadMetadata": {		"campaign": "urn:li:sponsoredCampaign:367378525"	}},"ownerInfo": {	"sponsoredAccountInfo": {		"name": "Angela Test"	}},"testLead": false,"associatedEntity": {	"associatedCreative": "urn:li:sponsoredCreative:121608865"},"leadType": "SPONSORED","leadMetadataInfo": {	"sponsoredLeadMetadataInfo": {		"campaign": {			"name": "Brand awareness - May 3, 2022",			"type": "SPONSORED_UPDATES",			"id": "urn:li:sponsoredCampaign:367378525"		}	}},"associatedEntityInfo": {	"associatedCreative": {		"intendedStatus": "ACTIVE",		"content": {			"reference": "urn:li:ugcPost:6927151919538794496"		},		"id": "urn:li:sponsoredCreative:121608865"	}},"id": "aaaabbbb-0000-cccc-1111-dddd2222eeee-5","submittedAt": 1686182358881,"formResponse": {	"answers": [{			"answerDetails": {				"textQuestionAnswer": {					"answer": "Hello World-testing purpose"				}			},			"questionId": 1		},		{			"answerDetails": {				"multipleChoiceAnswer": {					"options": [						1,						3					]				}			},			"questionId": 2		}	],	"consentResponses": [{		"accepted": true,		"consentId": 4	}]}
+{
+	"owner": {
+		"sponsoredAccount": "urn:li:sponsoredAccount:522529623"
+	},
+	"submitter": "urn:li:person:MpGcnvaU_p",
+	"versionedLeadGenFormUrn": "urn:li:versionedLeadGenForm:(urn:li:leadGenForm:3162,1)",
+	"leadMetadata": {
+		"sponsoredLeadMetadata": {
+			"campaign": "urn:li:sponsoredCampaign:367378525"
+		}
+	},
+	"ownerInfo": {
+		"sponsoredAccountInfo": {
+			"name": "Angela Test"
+		}
+	},
+	"testLead": false,
+	"associatedEntity": {
+		"associatedCreative": "urn:li:sponsoredCreative:121608865"
+	},
+	"leadType": "SPONSORED",
+	"leadMetadataInfo": {
+		"sponsoredLeadMetadataInfo": {
+			"campaign": {
+				"name": "Brand awareness - May 3, 2022",
+				"type": "SPONSORED_UPDATES",
+				"id": "urn:li:sponsoredCampaign:367378525"
+			}
+		}
+	},
+	"associatedEntityInfo": {
+		"associatedCreative": {
+			"intendedStatus": "ACTIVE",
+			"content": {
+				"reference": "urn:li:ugcPost:6927151919538794496"
+			},
+			"id": "urn:li:sponsoredCreative:121608865"
+		}
+	},
+	"id": "aaaabbbb-0000-cccc-1111-dddd2222eeee-5",
+	"submittedAt": 1686182358881,
+	"formResponse": {
+		"answers": [{
+				"answerDetails": {
+					"textQuestionAnswer": {
+						"answer": "Hello World-testing purpose"
+					}
+				},
+				"questionId": 1
+			},
+			{
+				"answerDetails": {
+					"multipleChoiceAnswer": {
+						"options": [
+							1,
+							3
+						]
+					}
+				},
+				"questionId": 2
+			}
+		],
+		"consentResponses": [{
+			"accepted": true,
+			"consentId": 4
+		}]
+	}
 }
 ```
 
@@ -1122,7 +1213,79 @@ curl -X GET 'https://api.linkedin.com/rest/leadFormResponses?ids=List("aaaabbbb-
 #### Sample Response
 
 ```json
-{"results": {	"aaaabbbb-0000-cccc-1111-dddd2222eeee-5": {		"owner": {			"sponsoredAccount": "urn:li:sponsoredAccount:522529623"		},		"submitter": "urn:li:person:MpGcnvaU_p",		"versionedLeadGenFormUrn": "urn:li:versionedLeadGenForm:(urn:li:leadGenForm:3162,1)",		"leadMetadata": {			"sponsoredLeadMetadata": {				"campaign": "urn:li:sponsoredCampaign:367378525"			}		},		"ownerInfo": {			"sponsoredAccountInfo": {				"name": "Angela Test"			}		},		"testLead": false,		"associatedEntity": {			"associatedCreative": "urn:li:sponsoredCreative:121608865"		},		"leadType": "SPONSORED",		"leadMetadataInfo": {			"sponsoredLeadMetadataInfo": {				"campaign": {					"name": "Brand awareness - May 3, 2022",					"type": "SPONSORED_UPDATES",					"id": "urn:li:sponsoredCampaign:367378525"				}			}		},		"associatedEntityInfo": {			"associatedCreative": {				"intendedStatus": "ACTIVE",				"content": {					"reference": "urn:li:ugcPost:6927151919538794496"				},				"id": "urn:li:sponsoredCreative:121608865"			}		},		"id": "aaaabbbb-0000-cccc-1111-dddd2222eeee-5",		"submittedAt": 1686182358881,		"formResponse": {			"answers": [{					"answerDetails": {						"textQuestionAnswer": {							"answer": "Hello World-testing purpose"						}					},					"questionId": 1				},				{					"answerDetails": {						"multipleChoiceAnswer": {							"options": [								1,								3							]						}					},					"questionId": 2				}			],			"consentResponses": [{				"accepted": true,				"consentId": 4			}]		}	},	"statuses": {},	"errors": {}}
+{
+	"results": {
+		"aaaabbbb-0000-cccc-1111-dddd2222eeee-5": {
+			"owner": {
+				"sponsoredAccount": "urn:li:sponsoredAccount:522529623"
+			},
+			"submitter": "urn:li:person:MpGcnvaU_p",
+			"versionedLeadGenFormUrn": "urn:li:versionedLeadGenForm:(urn:li:leadGenForm:3162,1)",
+			"leadMetadata": {
+				"sponsoredLeadMetadata": {
+					"campaign": "urn:li:sponsoredCampaign:367378525"
+				}
+			},
+			"ownerInfo": {
+				"sponsoredAccountInfo": {
+					"name": "Angela Test"
+				}
+			},
+			"testLead": false,
+			"associatedEntity": {
+				"associatedCreative": "urn:li:sponsoredCreative:121608865"
+			},
+			"leadType": "SPONSORED",
+			"leadMetadataInfo": {
+				"sponsoredLeadMetadataInfo": {
+					"campaign": {
+						"name": "Brand awareness - May 3, 2022",
+						"type": "SPONSORED_UPDATES",
+						"id": "urn:li:sponsoredCampaign:367378525"
+					}
+				}
+			},
+			"associatedEntityInfo": {
+				"associatedCreative": {
+					"intendedStatus": "ACTIVE",
+					"content": {
+						"reference": "urn:li:ugcPost:6927151919538794496"
+					},
+					"id": "urn:li:sponsoredCreative:121608865"
+				}
+			},
+			"id": "aaaabbbb-0000-cccc-1111-dddd2222eeee-5",
+			"submittedAt": 1686182358881,
+			"formResponse": {
+				"answers": [{
+						"answerDetails": {
+							"textQuestionAnswer": {
+								"answer": "Hello World-testing purpose"
+							}
+						},
+						"questionId": 1
+					},
+					{
+						"answerDetails": {
+							"multipleChoiceAnswer": {
+								"options": [
+									1,
+									3
+								]
+							}
+						},
+						"questionId": 2
+					}
+				],
+				"consentResponses": [{
+					"accepted": true,
+					"consentId": 4
+				}]
+			}
+		},
+		"statuses": {},
+		"errors": {}
+	}
 }
 ```
 

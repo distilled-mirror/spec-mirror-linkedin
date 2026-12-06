@@ -1,4 +1,4 @@
-# Conversions FAQ - LinkedIn | Microsoft Learn
+# Conversions FAQ - LinkedIn
 
 Warning
 

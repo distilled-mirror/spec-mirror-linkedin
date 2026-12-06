@@ -1,4 +1,4 @@
-# Integration Requirements for Lead Sync Generation - LinkedIn
+# Integration Requirements for Lead Sync Generation - LinkedIn | Microsoft Learn
 
 Warning
 

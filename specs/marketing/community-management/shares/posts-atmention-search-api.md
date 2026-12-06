@@ -1,4 +1,4 @@
-# People Typeahead API - LinkedIn | Microsoft Learn
+# People Typeahead API - LinkedIn
 
 Warning
 

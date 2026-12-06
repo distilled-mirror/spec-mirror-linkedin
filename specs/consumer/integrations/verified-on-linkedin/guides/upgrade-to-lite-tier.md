@@ -1,4 +1,4 @@
-# Verified on LinkedIn – Lite Tier - LinkedIn
+# Verified on LinkedIn – Lite Tier - LinkedIn | Microsoft Learn
 
 The Lite tier provides production access to the Verified on LinkedIn APIs, allowing applications to access verification data for all LinkedIn members.
 

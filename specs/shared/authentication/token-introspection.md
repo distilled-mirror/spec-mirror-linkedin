@@ -1,4 +1,4 @@
-# Token Introspection - LinkedIn | Microsoft Learn
+# Token Introspection - LinkedIn
 
 ## Introduction
 

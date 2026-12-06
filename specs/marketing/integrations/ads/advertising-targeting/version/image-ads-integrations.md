@@ -1,4 +1,4 @@
-# Image Ads API - LinkedIn | Microsoft Learn
+# Image Ads API - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Profile Details API (/identityMe) - LinkedIn
+# Profile Details API (/identityMe) - LinkedIn | Microsoft Learn
 
 The Profile Details API endpoint (`/identityMe`) retrieves LinkedIn member profile information including name, email, profile photo, and profile URL. Plus tier also provides access to current job and education details.
 

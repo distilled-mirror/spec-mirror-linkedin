@@ -1,4 +1,4 @@
-# Event Ads API - LinkedIn | Microsoft Learn
+# Event Ads API - LinkedIn
 
 Warning
 

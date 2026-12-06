@@ -1,4 +1,4 @@
-# Verified on LinkedIn – Release Notes - LinkedIn
+# Verified on LinkedIn – Release Notes - LinkedIn | Microsoft Learn
 
 The **Verified on LinkedIn API** enables developers and partners to display LinkedIn-trusted verification signals—confirming a member's **identity**, **workplace**, and other professional attributes—within their own platforms.
 

@@ -1,4 +1,4 @@
-# Integration Requirements for Audiences - LinkedIn | Microsoft Learn
+# Integration Requirements for Audiences - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# DMP Segment List Uploads - LinkedIn | Microsoft Learn
+# DMP Segment List Uploads - LinkedIn
 
 Warning
 

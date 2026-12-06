@@ -1,4 +1,4 @@
-# Celebration API - LinkedIn | Microsoft Learn
+# Celebration API - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Manage Audience Restrictions - LinkedIn | Microsoft Learn
+# Manage Audience Restrictions - LinkedIn
 
 Warning
 

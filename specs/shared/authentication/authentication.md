@@ -1,4 +1,4 @@
-# Authenticating with OAuth 2.0 Overview - LinkedIn
+# Authenticating with OAuth 2.0 Overview - LinkedIn | Microsoft Learn
 
 The LinkedIn API uses [OAuth 2.0](http://oauth.net/2/) for member (user) authorization and API authentication. Applications must be authorized and authenticated before they can fetch data from LinkedIn or get access to LinkedIn member data.
 

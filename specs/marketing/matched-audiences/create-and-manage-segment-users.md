@@ -1,4 +1,4 @@
-# DMP Segment Users - LinkedIn | Microsoft Learn
+# DMP Segment Users - LinkedIn
 
 Warning
 
@@ -258,7 +258,8 @@ A `400 Bad Request` is returned if the request syntax is incorrect. For correct 
 {
 "elements":
   [ 
-    {    "status":201
+    {
+	    "status":201
     },
     {
       "status":201

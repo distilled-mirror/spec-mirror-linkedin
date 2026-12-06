@@ -1,4 +1,4 @@
-# Getting Started - Reporting - LinkedIn | Microsoft Learn
+# Getting Started - Reporting - LinkedIn
 
 Warning
 

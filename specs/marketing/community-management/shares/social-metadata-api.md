@@ -1,4 +1,4 @@
-# Social Metadata API - LinkedIn | Microsoft Learn
+# Social Metadata API - LinkedIn
 
 Warning
 
