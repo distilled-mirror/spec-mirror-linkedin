@@ -1,4 +1,4 @@
-# Ad Account Users - LinkedIn | Microsoft Learn
+# Ad Account Users - LinkedIn
 
 Warning
 

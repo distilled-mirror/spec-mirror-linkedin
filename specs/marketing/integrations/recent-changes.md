@@ -1,4 +1,4 @@
-# Recent Marketing API Changes - LinkedIn | Microsoft Learn
+# Recent Marketing API Changes - LinkedIn
 
 Warning
 

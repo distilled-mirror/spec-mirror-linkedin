@@ -1,4 +1,4 @@
-# Video Analytics API - LinkedIn | Microsoft Learn
+# Video Analytics API - LinkedIn
 
 Warning
 

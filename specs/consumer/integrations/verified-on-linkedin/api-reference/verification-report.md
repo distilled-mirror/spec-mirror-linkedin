@@ -1,4 +1,4 @@
-# Verification Report API (/verificationReport) - LinkedIn | Microsoft Learn
+# Verification Report API (/verificationReport) - LinkedIn
 
 The Verification Report API allows you to retrieve verification information for LinkedIn members, including verification categories (e.g., `IDENTITY`, `WORKPLACE`), detailed metadata, and verification URLs for eligible members.
 

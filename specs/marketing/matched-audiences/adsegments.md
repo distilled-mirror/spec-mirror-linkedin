@@ -1,4 +1,4 @@
-# Ad Segments - LinkedIn | Microsoft Learn
+# Ad Segments - LinkedIn
 
 Warning
 

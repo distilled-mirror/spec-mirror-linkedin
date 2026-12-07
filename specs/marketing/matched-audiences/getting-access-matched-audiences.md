@@ -1,4 +1,4 @@
-# Getting Access to Matched Audiences API - LinkedIn | Microsoft Learn
+# Getting Access to Matched Audiences API - LinkedIn
 
 Warning
 

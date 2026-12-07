@@ -1,4 +1,4 @@
-# Audience Counts - LinkedIn | Microsoft Learn
+# Audience Counts - LinkedIn
 
 Warning
 

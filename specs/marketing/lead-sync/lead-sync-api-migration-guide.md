@@ -1,4 +1,4 @@
-# Migration Guide for Lead Sync APIs - LinkedIn | Microsoft Learn
+# Migration Guide for Lead Sync APIs - LinkedIn
 
 Warning
 

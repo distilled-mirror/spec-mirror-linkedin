@@ -1,4 +1,4 @@
-# LinkedIn API Query Tunneling - LinkedIn | Microsoft Learn
+# LinkedIn API Query Tunneling - LinkedIn
 
 To improve our network infrastructure and better serve API traffic globally, LinkedIn will begin rejecting API calls not meeting new criteria.
 

@@ -1,4 +1,4 @@
-# Deduplication - LinkedIn | Microsoft Learn
+# Deduplication - LinkedIn
 
 Warning
 

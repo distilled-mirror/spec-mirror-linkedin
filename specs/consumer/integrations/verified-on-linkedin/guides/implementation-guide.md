@@ -1,4 +1,4 @@
-# Implementation Guide - LinkedIn | Microsoft Learn
+# Implementation Guide - LinkedIn
 
 Comprehensive guide covering OAuth implementation, testing strategies, and production deployment best practices. These guidelines apply to all Verified on LinkedIn tiers (Development, Lite, and Plus).
 

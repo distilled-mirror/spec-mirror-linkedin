@@ -1,4 +1,4 @@
-# Verified on LinkedIn - FAQ - LinkedIn | Microsoft Learn
+# Verified on LinkedIn - FAQ - LinkedIn
 
 This comprehensive FAQ provides answers to common questions about integrating and using the **Verified on LinkedIn API**, including access, authentication, data returned, policy guidelines, and developer support.
 

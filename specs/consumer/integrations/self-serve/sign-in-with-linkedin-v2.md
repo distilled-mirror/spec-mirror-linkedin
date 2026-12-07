@@ -1,4 +1,4 @@
-# Sign In with LinkedIn using OpenID Connect - LinkedIn
+# Sign In with LinkedIn using OpenID Connect - LinkedIn | Microsoft Learn
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# little Text Format - LinkedIn | Microsoft Learn
+# little Text Format - LinkedIn
 
 Warning
 

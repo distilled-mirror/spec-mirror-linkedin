@@ -1,4 +1,4 @@
-# Dynamic UTM Tracking - LinkedIn | Microsoft Learn
+# Dynamic UTM Tracking - LinkedIn
 
 Warning
 

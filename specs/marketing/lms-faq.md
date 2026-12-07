@@ -1,4 +1,4 @@
-# Marketing API FAQ - LinkedIn | Microsoft Learn
+# Marketing API FAQ - LinkedIn
 
 Warning
 

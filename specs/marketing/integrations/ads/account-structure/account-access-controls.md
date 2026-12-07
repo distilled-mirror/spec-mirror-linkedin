@@ -1,4 +1,4 @@
-# Account Access Controls - LinkedIn | Microsoft Learn
+# Account Access Controls - LinkedIn
 
 Warning
 

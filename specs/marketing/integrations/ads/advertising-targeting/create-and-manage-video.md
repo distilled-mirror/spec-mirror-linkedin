@@ -1,4 +1,4 @@
-# Create and Manage Video Ads - LinkedIn | Microsoft Learn
+# Create and Manage Video Ads - LinkedIn
 
 Warning
 

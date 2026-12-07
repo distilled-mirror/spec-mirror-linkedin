@@ -1,4 +1,4 @@
-# Organizations and Brands Overview - LinkedIn | Microsoft Learn
+# Organizations and Brands Overview - LinkedIn
 
 Warning
 

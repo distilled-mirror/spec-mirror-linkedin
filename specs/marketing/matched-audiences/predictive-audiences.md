@@ -1,4 +1,4 @@
-# Predictive Audiences API - LinkedIn | Microsoft Learn
+# Predictive Audiences API - LinkedIn
 
 Warning
 
