@@ -1,4 +1,4 @@
-# Enabling Click IDs - LinkedIn | Microsoft Learn
+# Enabling Click IDs - LinkedIn
 
 Warning
 

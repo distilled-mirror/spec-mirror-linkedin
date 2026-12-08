@@ -1,4 +1,4 @@
-# Developer AI Policy - LinkedIn | Microsoft Learn
+# Developer AI Policy - LinkedIn
 
 Warning
 

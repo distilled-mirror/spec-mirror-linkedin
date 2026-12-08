@@ -1,4 +1,4 @@
-# Profile API - LinkedIn | Microsoft Learn
+# Profile API - LinkedIn
 
 Note
 

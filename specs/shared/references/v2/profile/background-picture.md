@@ -1,4 +1,4 @@
-# Background Picture Fields - LinkedIn | Microsoft Learn
+# Background Picture Fields - LinkedIn
 
 | Field Name | Description |
 | --- | --- |

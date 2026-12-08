@@ -1,4 +1,4 @@
-# LinkedIn A/B Testing Management API - LinkedIn | Microsoft Learn
+# LinkedIn A/B Testing Management API - LinkedIn
 
 Warning
 

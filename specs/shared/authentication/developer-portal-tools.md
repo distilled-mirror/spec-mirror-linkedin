@@ -1,4 +1,4 @@
-# Developer Portal Tools - LinkedIn
+# Developer Portal Tools - LinkedIn | Microsoft Learn
 
 The LinkedIn Developer Portal Token Generator Tool allows a quick and easy method for generating an access token to make authenticated API calls.
 

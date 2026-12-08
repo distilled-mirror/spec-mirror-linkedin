@@ -1,4 +1,4 @@
-# Conversions API Use Cases - LinkedIn | Microsoft Learn
+# Conversions API Use Cases - LinkedIn
 
 Warning
 

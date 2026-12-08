@@ -1,4 +1,4 @@
-# Verified on LinkedIn – Overview - LinkedIn
+# Verified on LinkedIn – Overview - LinkedIn | Microsoft Learn
 
 The Verified on LinkedIn API allows you to access trusted verification signals from LinkedIn members, enabling you to display verified identity and workplace information directly within your platform.
 

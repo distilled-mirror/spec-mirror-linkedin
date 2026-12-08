@@ -1,4 +1,4 @@
-# Organization Social Action Notifications - LinkedIn | Microsoft Learn
+# Organization Social Action Notifications - LinkedIn
 
 Warning
 

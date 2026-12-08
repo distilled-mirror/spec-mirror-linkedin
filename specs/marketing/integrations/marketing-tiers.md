@@ -1,4 +1,4 @@
-# LinkedIn Marketing API Program Access Tiers - LinkedIn | Microsoft Learn
+# LinkedIn Marketing API Program Access Tiers - LinkedIn
 
 Warning
 

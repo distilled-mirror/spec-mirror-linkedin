@@ -1,4 +1,4 @@
-# Ad Budget Pricing - LinkedIn | Microsoft Learn
+# Ad Budget Pricing - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Plus Tier Quickstart - LinkedIn
+# Plus Tier Quickstart - LinkedIn | Microsoft Learn
 
 Get from zero to your first successful API call displaying detailed verification data in 15 minutes. Plus tier provides enterprise-grade features including basic profile data, detailed verification metadata, and bulk validation capabilities.
 

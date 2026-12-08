@@ -1,4 +1,4 @@
-# Profile Location Reference Schema - LinkedIn | Microsoft Learn
+# Profile Location Reference Schema - LinkedIn
 
 ## geoLocation Field
 

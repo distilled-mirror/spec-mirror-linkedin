@@ -1,4 +1,4 @@
-# LinkedIn Consumer Solutions Platform - LinkedIn
+# LinkedIn Consumer Solutions Platform - LinkedIn | Microsoft Learn
 
 The LinkedIn Consumer Solutions Platform enables sites and applications the power to enhance their sign-in experience using the world's largest professional network. The Consumer Solutions Platform contains APIs to Sign In with LinkedIn and Share on LinkedIn. Follow the links below to learn more about the Consumer Solutions Platform APIs.
 

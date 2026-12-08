@@ -1,4 +1,4 @@
-# Network Update Social Actions - LinkedIn | Microsoft Learn
+# Network Update Social Actions - LinkedIn
 
 Warning
 

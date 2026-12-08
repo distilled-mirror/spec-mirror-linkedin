@@ -1,4 +1,4 @@
-# Field Projections - LinkedIn | Microsoft Learn
+# Field Projections - LinkedIn
 
 Field projection controls how much of an entity's data is displayed in response to an API request.
 
