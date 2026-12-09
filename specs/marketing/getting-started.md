@@ -1,4 +1,4 @@
-# Key Concepts - LinkedIn | Microsoft Learn
+# Key Concepts - LinkedIn
 
 Warning
 

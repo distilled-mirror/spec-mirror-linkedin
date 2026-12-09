@@ -1,4 +1,4 @@
-# Quick Start - LinkedIn | Microsoft Learn
+# Quick Start - LinkedIn
 
 Warning
 

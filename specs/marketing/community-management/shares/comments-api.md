@@ -1,4 +1,4 @@
-# Comments API - LinkedIn | Microsoft Learn
+# Comments API - LinkedIn
 
 Warning
 

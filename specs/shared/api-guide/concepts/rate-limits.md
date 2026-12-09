@@ -1,4 +1,4 @@
-# LinkedIn API Rate Limiting - LinkedIn | Microsoft Learn
+# LinkedIn API Rate Limiting - LinkedIn
 
 To prevent abuse and ensure service stability, all API requests are rate limited. Rate limits specify the maximum number of API calls that can be made in a 24 hour period. These limits reset at midnight [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) every day.
 

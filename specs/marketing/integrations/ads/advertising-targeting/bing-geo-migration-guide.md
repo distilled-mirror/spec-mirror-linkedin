@@ -1,4 +1,4 @@
-# Bing Geo Migration Guide - LinkedIn | Microsoft Learn
+# Bing Geo Migration Guide - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Conversions API - LinkedIn | Microsoft Learn
+# Conversions API - LinkedIn
 
 Warning
 
@@ -250,7 +250,16 @@ PUT https://api.linkedin.com/rest/campaignConversions?ids=List((campaign:urn%3Al
 
 ```json
 {
- "entities":{	"(campaign:urn%3Ali%3AsponsoredCampaign%3A345396555,conversion:urn%3Alla%3AllaPartnerConversion%3A104004)":{		"campaign":"urn:li:sponsoredCampaign:345396555",		"conversion":"urn:lla:llaPartnerConversion:104004"	},	"(campaign:urn%3Ali%3AsponsoredCampaign%3A345396777,conversion:urn%3Alla%3AllaPartnerConversion%3A104004)":{		"campaign":"urn:li:sponsoredCampaign:345396777",		"conversion":"urn:lla:llaPartnerConversion:104004"	}
+ "entities":
+	{
+		"(campaign:urn%3Ali%3AsponsoredCampaign%3A345396555,conversion:urn%3Alla%3AllaPartnerConversion%3A104004)":{
+			"campaign":"urn:li:sponsoredCampaign:345396555",
+			"conversion":"urn:lla:llaPartnerConversion:104004"
+		},
+		"(campaign:urn%3Ali%3AsponsoredCampaign%3A345396777,conversion:urn%3Alla%3AllaPartnerConversion%3A104004)":{
+			"campaign":"urn:li:sponsoredCampaign:345396777",
+			"conversion":"urn:lla:llaPartnerConversion:104004"
+		}
  	}
 }
 ```
@@ -267,9 +276,12 @@ curl -X PUT https://api.linkedin.com/rest/campaignConversions?ids=List((campaign
  "entities":
  {
   	"(campaign:urn%3Ali%3AsponsoredCampaign%3A345396555,conversion:urn%3Alla%3AllaPartnerConversion%3A104004)":{
-   		"campaign":"urn:li:sponsoredCampaign:345396555", 	"conversion":"urn:lla:llaPartnerConversion:104004"
+   		"campaign":"urn:li:sponsoredCampaign:345396555",
+	 	"conversion":"urn:lla:llaPartnerConversion:104004"
   	},
-  	"(campaign:urn%3Ali%3AsponsoredCampaign%3A345396777,conversion:urn%3Alla%3AllaPartnerConversion%3A104004)":{	"campaign":"urn:li:sponsoredCampaign:345396777",	"conversion":"urn:lla:llaPartnerConversion:104004"
+  	"(campaign:urn%3Ali%3AsponsoredCampaign%3A345396777,conversion:urn%3Alla%3AllaPartnerConversion%3A104004)":{
+		"campaign":"urn:li:sponsoredCampaign:345396777",
+		"conversion":"urn:lla:llaPartnerConversion:104004"
  	}
  }
 }'
@@ -446,10 +458,63 @@ POST https://api.linkedin.com/rest/conversionEvents
 ```
 
 ```json
-{"elements":[	{	      "conversion": "urn:lla:llaPartnerConversion:123",	      "conversionHappenedAt": 1590739275000,	      "conversionValue": {			"currencyCode": "USD",			"amount": "50.0"	       },	       "user": {			"userIds": [ {			       "idType": "SHA256_EMAIL",			       "idValue": "bad8677b6c86f5d308ee82786c183482a5995f066694246c58c4df37b0cc41f1"			       }		   	],			"userInfo": {				"firstName": "mike",				"lastName": "smith",				"title": "software engineer",				"companyName": "microsoft",				"countryCode": "US"
+{
+	"elements":
+	[
+		{
+		      "conversion": "urn:lla:llaPartnerConversion:123",
+		      "conversionHappenedAt": 1590739275000,
+		      "conversionValue": {
+				"currencyCode": "USD",
+				"amount": "50.0"
+		       },
+		       "user": {
+				"userIds": [ {
+				       "idType": "SHA256_EMAIL",
+				       "idValue": "bad8677b6c86f5d308ee82786c183482a5995f066694246c58c4df37b0cc41f1"
+				       }
+			   	],
+				"userInfo": {
+					"firstName": "mike",
+					"lastName": "smith",
+					"title": "software engineer",
+					"companyName": "microsoft",
+					"countryCode": "US"
          			}
-     			},		"eventId" : "abc234"	}, {	      "conversion": "urn:lla:llaPartnerConversion:123",	      "conversionHappenedAt": 162723579000,	      "conversionValue": {			"currencyCode": "USD",			"amount": "100.0"	       },	       "user": {			"userIds": [ {					"idType": "SHA256_EMAIL",					"idValue": "dsfgrtg56u767ujy982fgnbmcsdocl46c58c56b650cik230bb9"			       	}, {					"idType": "LINKEDIN_FIRST_PARTY_ADS_TRACKING_UUID",					"idValue": "ufh8h5-gh6t7-ph4j7h-mkl86n1"
-               			}, {	               "idType": "PLAINTEXT_IP_ADDRESS",	               "idValue": "103.20.92.12"	               	}, {	               "idType": "GOOGLE_AID",	               "idValue": "AEBE52E7-03EE-455A-B3C4-E57283966239"	               	} ],			"userInfo": {				"firstName": "jason",				"lastName": "bourne",				"title": "tech lead",				"companyName": "github",				"countryCode": "US"				}			},		"eventId" : "abc345"		}]
+     			},
+			"eventId" : "abc234"
+		}, {
+		      "conversion": "urn:lla:llaPartnerConversion:123",
+		      "conversionHappenedAt": 162723579000,
+		      "conversionValue": {
+				"currencyCode": "USD",
+				"amount": "100.0"
+		       },
+		       "user": {
+				"userIds": [ {
+						"idType": "SHA256_EMAIL",
+						"idValue": "dsfgrtg56u767ujy982fgnbmcsdocl46c58c56b650cik230bb9"
+				       	}, {
+						"idType": "LINKEDIN_FIRST_PARTY_ADS_TRACKING_UUID",
+						"idValue": "ufh8h5-gh6t7-ph4j7h-mkl86n1"
+               			}, {
+		               "idType": "PLAINTEXT_IP_ADDRESS",
+		               "idValue": "103.20.92.12"
+		               	}, {
+		               "idType": "GOOGLE_AID",
+		               "idValue": "AEBE52E7-03EE-455A-B3C4-E57283966239"
+		               	} ],
+				"userInfo": {
+					"firstName": "jason",
+					"lastName": "bourne",
+					"title": "tech lead",
+					"companyName": "github",
+					"countryCode": "US"
+					}
+				},
+			"eventId" : "abc345"
+			}
+	]
 }
 ```
 
@@ -462,10 +527,62 @@ curl -X POST 'https://api.linkedin.com/rest/conversionEvents' \
 -H 'X-RestLi-Method: BATCH_CREATE' \
 -H 'Linkedin-Version: {yyyymm}' \
 --data '{
-"elements":[	{	      "conversion": "urn:lla:llaPartnerConversion:123",	      "conversionHappenedAt": 1590739275000,	      "conversionValue": {			"currencyCode": "USD",			"amount": "50.0"	       } ,	       "user": {			"userIds": [ {			       "idType": "SHA256_EMAIL",			       "idValue": "bad8677b6c86f5d308ee82786c183482a5995f066694246c58c4df37b0cc41f1"			      	}		   	],			"userInfo": {				"firstName": "mike",				"lastName": "smith",				"title": "software engineer",				"companyName": "microsoft",				"countryCode": "US"			}
-     			},		"eventId" : "abc234"	}, {	      "conversion": "urn:lla:llaPartnerConversion:123",	      "conversionHappenedAt": 162723579000,	      "conversionValue": {			"currencyCode": "USD",			"amount": "100.0"	       },	       "user": {			"userIds": [ {					"idType": "SHA256_EMAIL",					"idValue": "dsfgrtg56u767ujy982fgnbmcsdocl46c58c56b650cik230bb9"			       	}, {					"idType": "LINKEDIN_FIRST_PARTY_ADS_TRACKING_UUID",					"idValue": "ufh8h5-gh6t7-ph4j7h-mkl86n1"
-               			}, {	               "idType": "PLAINTEXT_IP_ADDRESS",	               "idValue": "103.20.92.12"	               	}, {	               "idType": "GOOGLE_AID",	               "idValue": "AEBE52E7-03EE-455A-B3C4-E57283966239"	               	} ],			"userInfo": {					"firstName": "jason",					"lastName": "bourne",					"title": "tech lead",					"companyName": "github",					"countryCode": "US"
-         				}			},		"eventId" : "abc345"	}]
+"elements":
+	[
+		{
+		      "conversion": "urn:lla:llaPartnerConversion:123",
+		      "conversionHappenedAt": 1590739275000,
+		      "conversionValue": {
+				"currencyCode": "USD",
+				"amount": "50.0"
+		       } ,
+		       "user": {
+				"userIds": [ {
+				       "idType": "SHA256_EMAIL",
+				       "idValue": "bad8677b6c86f5d308ee82786c183482a5995f066694246c58c4df37b0cc41f1"
+				      	}
+			   	],
+				"userInfo": {
+					"firstName": "mike",
+					"lastName": "smith",
+					"title": "software engineer",
+					"companyName": "microsoft",
+					"countryCode": "US"
+				}
+     			},
+			"eventId" : "abc234"
+		}, {
+		      "conversion": "urn:lla:llaPartnerConversion:123",
+		      "conversionHappenedAt": 162723579000,
+		      "conversionValue": {
+				"currencyCode": "USD",
+				"amount": "100.0"
+		       },
+		       "user": {
+				"userIds": [ {
+						"idType": "SHA256_EMAIL",
+						"idValue": "dsfgrtg56u767ujy982fgnbmcsdocl46c58c56b650cik230bb9"
+				       	}, {
+						"idType": "LINKEDIN_FIRST_PARTY_ADS_TRACKING_UUID",
+						"idValue": "ufh8h5-gh6t7-ph4j7h-mkl86n1"
+               			}, {
+		               "idType": "PLAINTEXT_IP_ADDRESS",
+		               "idValue": "103.20.92.12"
+		               	}, {
+		               "idType": "GOOGLE_AID",
+		               "idValue": "AEBE52E7-03EE-455A-B3C4-E57283966239"
+		               	} ],
+				"userInfo": {
+						"firstName": "jason",
+						"lastName": "bourne",
+						"title": "tech lead",
+						"companyName": "github",
+						"countryCode": "US"
+         				}
+				},
+			"eventId" : "abc345"
+		}
+	]
 }'
 ```
 

@@ -1,4 +1,4 @@
-# Organization Lookup - LinkedIn | Microsoft Learn
+# Organization Lookup - LinkedIn
 
 Warning
 

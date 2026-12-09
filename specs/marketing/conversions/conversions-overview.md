@@ -1,4 +1,4 @@
-# Conversions - Overview - LinkedIn | Microsoft Learn
+# Conversions - Overview - LinkedIn
 
 Warning
 

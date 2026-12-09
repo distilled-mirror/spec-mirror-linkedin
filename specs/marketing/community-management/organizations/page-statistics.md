@@ -1,4 +1,4 @@
-# Organization Page Statistics - LinkedIn | Microsoft Learn
+# Organization Page Statistics - LinkedIn
 
 Warning
 

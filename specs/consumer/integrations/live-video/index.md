@@ -1,4 +1,4 @@
-# Live Events APIs - LinkedIn | Microsoft Learn
+# Live Events APIs - LinkedIn
 
 ## Overview
 

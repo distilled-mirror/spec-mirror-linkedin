@@ -1,4 +1,4 @@
-# LinkedIn Event APIs - LinkedIn | Microsoft Learn
+# LinkedIn Event APIs - LinkedIn
 
 Warning
 

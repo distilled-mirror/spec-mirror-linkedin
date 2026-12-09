@@ -1,4 +1,4 @@
-# Posts API - LinkedIn | Microsoft Learn
+# Posts API - LinkedIn
 
 Warning
 

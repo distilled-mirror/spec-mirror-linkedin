@@ -1,4 +1,4 @@
-# Updated Marketing API Error Responses - LinkedIn | Microsoft Learn
+# Updated Marketing API Error Responses - LinkedIn
 
 Warning
 

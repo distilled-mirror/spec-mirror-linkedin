@@ -1,4 +1,4 @@
-# Conversions API Schema - LinkedIn | Microsoft Learn
+# Conversions API Schema - LinkedIn
 
 ## Conversion Rule API Schema
 

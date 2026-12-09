@@ -1,4 +1,4 @@
-# Organization Access Control by Role - LinkedIn | Microsoft Learn
+# Organization Access Control by Role - LinkedIn
 
 Warning
 

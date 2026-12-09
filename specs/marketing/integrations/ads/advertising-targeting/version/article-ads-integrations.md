@@ -1,4 +1,4 @@
-# Article Ads API - LinkedIn | Microsoft Learn
+# Article Ads API - LinkedIn
 
 Warning
 

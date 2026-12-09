@@ -1,4 +1,4 @@
-# Refresh Tokens with OAuth 2.0 - LinkedIn | Microsoft Learn
+# Refresh Tokens with OAuth 2.0 - LinkedIn
 
 LinkedIn supports programmatic refresh tokens for all approved Marketing Developer Platform (MDP) partners.
 

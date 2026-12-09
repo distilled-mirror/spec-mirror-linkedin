@@ -1,4 +1,4 @@
-# Integration Requirements for Community Management - LinkedIn | Microsoft Learn
+# Integration Requirements for Community Management - LinkedIn
 
 Warning
 

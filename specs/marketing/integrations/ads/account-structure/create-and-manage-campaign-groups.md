@@ -1,4 +1,4 @@
-# Create and Manage Campaign Groups - LinkedIn | Microsoft Learn
+# Create and Manage Campaign Groups - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Poll API - LinkedIn | Microsoft Learn
+# Poll API - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Carousel Ads API - LinkedIn | Microsoft Learn
+# Carousel Ads API - LinkedIn
 
 Warning
 

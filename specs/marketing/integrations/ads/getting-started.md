@@ -1,4 +1,4 @@
-# Campaign Management Getting Started - LinkedIn | Microsoft Learn
+# Campaign Management Getting Started - LinkedIn
 
 Warning
 

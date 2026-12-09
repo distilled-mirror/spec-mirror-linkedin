@@ -1,4 +1,4 @@
-# Metrics Available in LinkedIn Ads Reporting - LinkedIn | Microsoft Learn
+# Metrics Available in LinkedIn Ads Reporting - LinkedIn
 
 | Field Name | Type | Description |
 | --- | --- | --- |

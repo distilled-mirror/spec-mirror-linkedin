@@ -1,4 +1,4 @@
-# Image API - LinkedIn | Microsoft Learn
+# Image API - LinkedIn
 
 Warning
 

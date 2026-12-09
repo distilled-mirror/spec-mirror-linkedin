@@ -1,4 +1,4 @@
-# Getting Access to Conversions API - LinkedIn | Microsoft Learn
+# Getting Access to Conversions API - LinkedIn
 
 Warning
 

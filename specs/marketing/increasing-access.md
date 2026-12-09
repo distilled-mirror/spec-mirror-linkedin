@@ -1,4 +1,4 @@
-# Increasing Access - LinkedIn | Microsoft Learn
+# Increasing Access - LinkedIn
 
 Warning
 

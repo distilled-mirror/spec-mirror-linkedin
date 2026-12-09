@@ -1,4 +1,4 @@
-# LMS API Documentation Versioning - LinkedIn | Microsoft Learn
+# LMS API Documentation Versioning - LinkedIn
 
 Warning
 

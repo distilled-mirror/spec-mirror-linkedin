@@ -1,4 +1,4 @@
-# Create and Manage LinkedIn Campaigns - LinkedIn | Microsoft Learn
+# Create and Manage LinkedIn Campaigns - LinkedIn
 
 Warning
 
@@ -539,7 +539,7 @@ Three optimization types which can be mapped to their corresponding objectives a
 - Maximum CPC bidding based on objectives.
 - Optimized ad rotation based on objectives.
 
-| **Objective Group ** | **Objective ** | **Autobidding\* ** | **Maximum CPC Bid ** | **Maximum CPM Bid ** | **Maximum CPV Bid ** |
+| **Objective Group** | **Objective** | **Autobidding\*** | **Maximum CPC Bid** | **Maximum CPM Bid** | **Maximum CPV Bid** |
 | --- | --- | --- | --- | --- | --- |
 | Awareness | Brand awareness | Optimizes for reach or impressions. | N/A | Optimizes for reach or impressions. | N/A |
 | Consideration | Website visits | Optimizes for destination URL clicks. | Optimizes for destination URL clicks. | Optimizes for impressions. | N/A |

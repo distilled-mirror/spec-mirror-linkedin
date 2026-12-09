@@ -1,4 +1,4 @@
-# Matched Audiences FAQ - LinkedIn | Microsoft Learn
+# Matched Audiences FAQ - LinkedIn
 
 Warning
 

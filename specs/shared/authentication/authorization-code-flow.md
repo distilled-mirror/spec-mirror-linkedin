@@ -1,4 +1,4 @@
-# LinkedIn 3-Legged OAuth Flow - LinkedIn | Microsoft Learn
+# LinkedIn 3-Legged OAuth Flow - LinkedIn
 
 The Authorization Code Flow is used for applications to request permission from a LinkedIn member to access their account data. The level of access or profile detail is explicitly requested using the `scope` parameter during the authorization process outlined below. This workflow will send a consent prompt to a selected member, and once approved your application may begin making API calls on behalf of that member.
 

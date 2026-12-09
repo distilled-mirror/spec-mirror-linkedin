@@ -1,4 +1,4 @@
-# Member Post Statistics - LinkedIn | Microsoft Learn
+# Member Post Statistics - LinkedIn
 
 Warning
 

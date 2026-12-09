@@ -1,4 +1,4 @@
-# Conversion Tracking - LinkedIn | Microsoft Learn
+# Conversion Tracking - LinkedIn
 
 Warning
 

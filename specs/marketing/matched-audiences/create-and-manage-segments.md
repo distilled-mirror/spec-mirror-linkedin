@@ -1,4 +1,4 @@
-# DMP Segments - LinkedIn | Microsoft Learn
+# DMP Segments - LinkedIn
 
 Warning
 
@@ -238,7 +238,7 @@ curl -X GET 'https://api.linkedin.com/rest/dmpSegments?ids=List(10804,10814)' \
 }
 ```
 
-This request always returns a `200 OK` HTTP status. If some of the IDs in the request are invalid, the results for the other IDs are returned. If none of the IDs in the batch are valid, the empty response `{  "statuses": {},  "results": {},  "errors": {}}` is returned.
+This request always returns a `200 OK` HTTP status. If some of the IDs in the request are invalid, the results for the other IDs are returned. If none of the IDs in the batch are valid, the empty response `{  "statuses": {},  "results": {},  "errors": {}}` is returned.
 
 ## Update DMP Segment
 

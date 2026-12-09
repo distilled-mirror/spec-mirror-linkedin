@@ -1,4 +1,4 @@
-# Organization Share Statistics - LinkedIn | Microsoft Learn
+# Organization Share Statistics - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Member Follower Statistics - LinkedIn | Microsoft Learn
+# Member Follower Statistics - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Share on LinkedIn - LinkedIn | Microsoft Learn
+# Share on LinkedIn - LinkedIn
 
 ## Overview
 

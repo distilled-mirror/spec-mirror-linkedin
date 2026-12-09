@@ -1,4 +1,4 @@
-# MultiImage API - LinkedIn | Microsoft Learn
+# MultiImage API - LinkedIn
 
 Warning
 

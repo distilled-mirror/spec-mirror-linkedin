@@ -1,4 +1,4 @@
-# Message Ads API - LinkedIn | Microsoft Learn
+# Message Ads API - LinkedIn
 
 Warning
 

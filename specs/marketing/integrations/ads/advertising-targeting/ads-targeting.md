@@ -1,4 +1,4 @@
-# Ad Targeting - LinkedIn | Microsoft Learn
+# Ad Targeting - LinkedIn
 
 Warning
 

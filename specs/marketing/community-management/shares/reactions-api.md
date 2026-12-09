@@ -1,4 +1,4 @@
-# Reactions API - LinkedIn | Microsoft Learn
+# Reactions API - LinkedIn
 
 Warning
 

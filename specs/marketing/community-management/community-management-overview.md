@@ -1,4 +1,4 @@
-# Community Management - Overview - LinkedIn | Microsoft Learn
+# Community Management - Overview - LinkedIn
 
 Warning
 

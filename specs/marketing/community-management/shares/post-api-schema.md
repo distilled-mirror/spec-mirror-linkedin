@@ -1,4 +1,4 @@
-# Post Schema - LinkedIn | Microsoft Learn
+# Post Schema - LinkedIn
 
 | Field | Format | Description | Required |
 | --- | --- | --- | --- |

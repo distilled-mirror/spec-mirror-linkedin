@@ -1,4 +1,4 @@
-# Restricted Uses of LinkedIn Marketing APIs and Data - LinkedIn | Microsoft Learn
+# Restricted Uses of LinkedIn Marketing APIs and Data - LinkedIn
 
 Warning
 

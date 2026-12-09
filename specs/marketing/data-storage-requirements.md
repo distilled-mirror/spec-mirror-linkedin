@@ -1,4 +1,4 @@
-# LinkedIn Marketing API Program Data Storage Requirements - LinkedIn | Microsoft Learn
+# LinkedIn Marketing API Program Data Storage Requirements - LinkedIn
 
 Warning
 

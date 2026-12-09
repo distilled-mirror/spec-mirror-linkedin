@@ -1,4 +1,4 @@
-# Create and Manage Ad Accounts - LinkedIn | Microsoft Learn
+# Create and Manage Ad Accounts - LinkedIn
 
 Warning
 

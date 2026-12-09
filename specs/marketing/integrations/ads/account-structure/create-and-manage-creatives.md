@@ -1,4 +1,4 @@
-# Create and Manage Creatives - LinkedIn | Microsoft Learn
+# Create and Manage Creatives - LinkedIn
 
 Warning
 

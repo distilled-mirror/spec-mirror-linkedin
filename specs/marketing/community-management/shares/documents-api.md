@@ -1,4 +1,4 @@
-# Documents API - LinkedIn | Microsoft Learn
+# Documents API - LinkedIn
 
 Warning
 

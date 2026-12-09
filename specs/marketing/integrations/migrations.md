@@ -1,4 +1,4 @@
-# Migrations - LinkedIn | Microsoft Learn
+# Migrations - LinkedIn
 
 Warning
 

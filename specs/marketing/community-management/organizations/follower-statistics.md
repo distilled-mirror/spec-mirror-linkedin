@@ -1,4 +1,4 @@
-# Organization Follower Statistics - LinkedIn | Microsoft Learn
+# Organization Follower Statistics - LinkedIn
 
 Warning
 

@@ -1,4 +1,4 @@
-# Event Management Overview - LinkedIn | Microsoft Learn
+# Event Management Overview - LinkedIn
 
 Warning
 

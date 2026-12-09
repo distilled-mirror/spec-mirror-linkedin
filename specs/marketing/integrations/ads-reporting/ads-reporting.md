@@ -1,4 +1,4 @@
-# Reporting - LinkedIn | Microsoft Learn
+# Reporting - LinkedIn
 
 Warning
 

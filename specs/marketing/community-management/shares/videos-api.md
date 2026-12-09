@@ -1,4 +1,4 @@
-# Videos API - LinkedIn | Microsoft Learn
+# Videos API - LinkedIn
 
 Warning
 
