@@ -48,6 +48,7 @@ The following restrictions apply based on your query parameters.
 - Professional Demographic pivots only support the top 100 professional demographic values for each creative for each day. Example: If a creative is shown to members with 1,000 different titles, a query for the impressions for that creative with a `MEMBER_JOB_TITLE` pivot returns the 100 titles with the most impressions for that creative for that day.
 - Professional Demographic values are not returned for ads receiving engagement from too few members.
 - Professional Demographic pivots have a minimum threshold of 3 events. Professional Demographic values with less than 3 events are dropped from the query results.
+- `timeGranularity=DAILY` is accepted with Professional Demographic pivots, but each daily row is subject to the minimum threshold of 3 events (rows below it are dropped) and to privacy approximation. Summing daily demographic data therefore gives inaccurate totals that can differ from Campaign Manager and from non-demographic pivots. To avoid the discrepancy, use a coarser granularity such as `ALL` or `MONTHLY` for demographic pivots, and take totals from a non-demographic pivot.
 - Professional Demographic pivots don't support carousel metrics.
 
 ### Delays

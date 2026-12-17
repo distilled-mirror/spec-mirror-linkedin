@@ -19,7 +19,7 @@ The Advertising API and Community Management API each have two access tiers (Dev
 
 If you're using a professional demographic pivot, LinkedIn will approximate data in order to protect member privacy at the more granular levels. The professional demographic metrics will be within three units (impressions, clicks, or conversions) of actual results in almost all cases.
 
-If a campaign is queried at the daily level, noise (+/- 3) will be added to each result per day. If a campaign is queried at the week level noise will be added in once per week. Additionally, a minimum 3 threshold exists for reporting metrics such impressions, clicks, conversions, spend.
+If a campaign is queried at the daily level, noise (+/- 3) will be added to each result per day. If a campaign is queried at the week level noise will be added in once per week. Additionally, a minimum 3 threshold exists for reporting metrics such impressions, clicks, conversions, spend. Because of this, summing daily professional demographic results gives inaccurate totals; use `timeGranularity=ALL` or `MONTHLY` for demographic pivots and take totals from a non-demographic pivot.
 
 Because metrics are approximate for privacy protection, you may observe inconsistencies when:
 
