@@ -26,7 +26,7 @@ All requests must include the following headers:
 | Header | Value | Description |
 | --- | --- | --- |
 | `Authorization` | `Bearer <ACCESS_TOKEN>` | OAuth 2.0 access token with `rw_credibilitySignals` scope |
-| `LinkedIn-Version` | `202604` (`202609` or later required for `username`/`userAccountUrl`) | API version |
+| `LinkedIn-Version` | `202604` (`202609` or later required for `username`/`userAccountUrl`; `202610` or `202611` required for `offLinkedInDeliverables`) | API version |
 | `X-Restli-Protocol-Version` | `2.0.0` | Rest.li protocol version |
 
 ## Schema
@@ -41,6 +41,7 @@ All requests must include the following headers:
 | `activityMetrics` | array[ActivityMetric] | Latest approved Activity metrics for the connected app. The array may contain at most two metrics. See [Activity Metrics](activity-metrics?context=linkedin/consumer/context) for the field schema and usage. | Optional |
 | `username` | String | The member's username on the partner's platform. `APP` credibility signals only. Available starting `LinkedIn-Version``202609`. | Optional |
 | `userAccountUrl` | String | URL of the member's account/profile on the partner's platform. `APP` credibility signals only. Available starting `LinkedIn-Version``202609`. | Optional |
+| `offLinkedInDeliverables` | array[OffLinkedInDeliverable] | Partner-selected off-LinkedIn articles (zero to two) for the connected app. `APP` updates (`PUT`) only, for approved partners, with `LinkedIn-Version``202610` or `202611`. See [Articles](articles?context=linkedin/consumer/context) for the schema and usage. | Optional |
 
 Note
 
@@ -218,9 +219,9 @@ Access tokens for this API follow the standard OAuth model described in [Getting
 
 For general API error handling guidance, see the [LinkedIn API Error Handling Guide](../../../../shared/api-guide/concepts/error-handling?context=linkedin/consumer/context).
 
-## Planned article integration
+## Article integration
 
-Articles are planned for updates to existing connected-app (`APP`) signals. See [Articles](articles?context=linkedin/consumer/context) for the draft request shape and integration checklist. Article writes are not yet enabled for partner integration; supported API version and access require confirmation from LinkedIn.
+Articles can be added to existing connected-app (`APP`) signals for approved partners. See [Articles](articles?context=linkedin/consumer/context) for the request shape, supported API versions, and integration checklist. Contact your LinkedIn technical contact to confirm access for your application.
 
 ## Related Resources
 
@@ -231,4 +232,4 @@ Articles are planned for updates to existing connected-app (`APP`) signals. See 
 - **[FAQ](../faq)** – Rate limits, data storage, and integration questions
 - **[Certification](../certification)** – Required test cases for production access
 - **[Authorization Code Flow](../../../../shared/authentication/authorization-code-flow?context=linkedin/consumer/context)** – 3-legged OAuth implementation
-- **[Articles (planned)](articles?context=linkedin/consumer/context)** - Draft integration guidance for partner-selected off-LinkedIn articles.
+- **[Articles](articles?context=linkedin/consumer/context)** - Integration guidance for partner-selected off-LinkedIn articles.

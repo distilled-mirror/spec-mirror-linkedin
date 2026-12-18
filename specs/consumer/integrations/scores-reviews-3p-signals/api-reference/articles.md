@@ -2,11 +2,11 @@
 
 Important
 
-**Status: planned; not yet enabled.** This page describes the article integration being prepared for partner use. LinkedIn must confirm the supported API version, access, and testing instructions before you send article requests. Existing access to the Credibility Signal V2 API does not establish access to Articles.
+**Status: available to approved partners.** Article updates are enabled in production. Existing access to the Credibility Signal V2 API does not establish access to Articles; confirm access for your application with your LinkedIn technical contact before you send article requests. Preview presentation in the profile UI is managed separately from accepting an update.
 
 ## Description
 
-Articles let partners select up to two externally hosted articles for a member's connected external account. The planned integration extends the [Credibility Signal V2 API](credibility-signal-v2?context=linkedin/consumer/context) for `APP` entities; it does not introduce a separate Articles endpoint.
+Articles let partners select up to two externally hosted articles for a member's connected external account. The integration extends the [Credibility Signal V2 API](credibility-signal-v2?context=linkedin/consumer/context) for `APP` entities; it does not introduce a separate Articles endpoint.
 
 Partners submit article URLs. They do not supply preview titles, descriptions, images, publication dates, or internal content identifiers. Preview presentation is managed by LinkedIn and is separate from accepting an API update.
 
@@ -24,7 +24,7 @@ Before testing Articles, confirm:
 
 - Your application is approved for the article use case and has the required `rw_credibilitySignals` scope with member authorization.
 - The member has a connected `APP` credibility signal created through the Credibility Signal V2 API, and you have its identifier. Articles apply only to these records; they are not supported on legacy connected-account records.
-- LinkedIn has supplied the supported Articles API version and authorized test environment.
+- You are using a supported Articles API version (`202610` or `202611`) and an authorized test environment.
 - Your article URLs and expected integration behavior have been reviewed with LinkedIn.
 
 ## Identify the member and connected account
@@ -69,7 +69,7 @@ This section describes the existing parent API setup, not article creation. If y
 1. Complete the member-authorized, three-legged OAuth flow with `rw_credibilitySignals`.
 2. Create the `APP` signal without articles using the [Credibility Signal V2 API](credibility-signal-v2?context=linkedin/consumer/context).
 3. Retain the returned signal identifier for subsequent updates.
-4. Send article updates only after LinkedIn confirms Articles access and the supported version.
+4. Send article updates only after LinkedIn confirms Articles access for your application.
 
 ### Create the signal without articles
 
@@ -128,11 +128,11 @@ Do not include articles in a `POST` create request. Establish the connected-acco
 | Header | Value | Description |
 | --- | --- | --- |
 | `Authorization` | `Bearer <access-token>` | Member-authorized OAuth 2.0 access token with the required scope. |
-| `LinkedIn-Version` | `202610` | Version used for Articles requests in LinkedIn testing. |
+| `LinkedIn-Version` | `202610` or `202611` | Supported versions for Articles requests. |
 | `X-Restli-Protocol-Version` | `2.0.0` | Rest.li protocol version. |
 | `Content-Type` | `application/json` | Request body format. |
 
-The article-update examples below describe the planned enabled operation. They must not be sent until LinkedIn confirms Articles availability. The preceding account-creation and retrieval examples use the existing parent API.
+Send the article-update examples below only after LinkedIn confirms Articles access for your application. The preceding account-creation and retrieval examples use the existing parent API.
 
 ## Schema
 
@@ -170,7 +170,7 @@ Each entry selects the `article` variant:
 
 ## Update rules
 
-After enablement, the intended list behavior is:
+List behavior is:
 
 | Request | Effect |
 | --- | --- |
@@ -193,9 +193,9 @@ Each example includes the endpoint, headers, and complete request body. They all
 | --- | --- |
 | `<MEMBER_ACCESS_TOKEN>` | A valid token for the member whose connected account is being updated. |
 | `<URL_ENCODED_CREDIBILITY_SIGNAL_URN>` | The encoded identifier retained from connected-account creation. |
-| `<CONFIRMED_ARTICLES_VERSION>` | `202610`. Do not substitute a version from another feature. |
+| `<CONFIRMED_ARTICLES_VERSION>` | `202610` or `202611`. Do not substitute a version from another feature. |
 
-The resulting lists below describe the intended effect of a successful enabled update, not observed live responses.
+The resulting lists below describe the effect of a successful update.
 
 ### Add the first article
 
@@ -294,11 +294,11 @@ Do not copy an article list into every unrelated update. See Refresh and retry b
 
 ### Availability errors
 
-While article writes remain disabled, a request containing `offLinkedInDeliverables`, including an empty array, can return `501 Not Implemented`. This is not an instruction to retry or switch to another API version. Confirm availability with your LinkedIn technical contact.
+A request containing `offLinkedInDeliverables`, including an empty array, is rejected with `400 INVALID_ARGUMENT` when articles are not enabled for the member. Do not retry continuously or switch API versions to bypass the restriction. Confirm availability with your LinkedIn technical contact.
 
-### Enabled-operation responses
+### Successful and error responses
 
-A successful article update returns `204 No Content` with no response body, as for other Credibility Signal V2 updates. LinkedIn verified this with a `PUT` containing `entityType` and `offLinkedInDeliverables` using `LinkedIn-Version: 202610`. Article-specific HTTP error mappings remain pending integration verification.
+A successful article update returns `204 No Content` with no response body, as for other Credibility Signal V2 updates. LinkedIn verified this with a `PUT` containing `entityType` and `offLinkedInDeliverables` using `LinkedIn-Version: 202610` and `202611`. Article-specific HTTP error mappings remain pending integration verification.
 
 Even when an update succeeds, do not interpret its response as confirmation that profile previews are already visible. Preview presentation requires separate verification.
 
@@ -310,10 +310,10 @@ A `GET` on the connected-app signal does not return `offLinkedInDeliverables`, s
 
 | Situation | What to check |
 | --- | --- |
-| Article request returns `501 Not Implemented` | Confirm Articles enablement. Do not retry continuously or switch API versions to bypass the restriction. |
+| Article request returns `400` with "offLinkedInDeliverables is not enabled for this request" | Confirm Articles enablement for the member. Do not retry continuously or switch API versions to bypass the restriction. |
 | Authentication or permission error | Use the correct member's valid token, granted scope, and approved partner application. Your application must be the partner application associated with the product on the connected account; otherwise the update is rejected as not permitted. Changing body fields cannot change the authenticated member. |
 | Signal is not found or cannot be accessed | Check the returned signal identifier, member/account association, and URL encoding. The connected account must exist as a Credibility Signal V2 `APP` record before articles are accepted; a missing or legacy-only record is reported as not found. Do not create another account signal automatically in response to an uncertain failure. |
-| Invalid article input after enablement | Check the direct-array shape, `article` variant, required `articleUrl`, HTTP(S) URL with a host, URL length, two-item cap, and exact duplicates. |
+| Invalid article input | Check the direct-array shape, `article` variant, required `articleUrl`, HTTP(S) URL with a host, URL length, two-item cap, and exact duplicates. |
 | Timeout or processing error | Treat the outcome as uncertain and follow the agreed retry policy. Do not assume that no downstream work occurred. |
 | GET response has no articles | Partner article readback is not currently available; this alone does not prove that stored associations are empty. |
 
